@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+.DS_Store
+# Raw Reddit text stays local: re-create it with src/01_scrape_reddit.py
+data/raw/
