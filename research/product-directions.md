@@ -1,5 +1,23 @@
 # Product directions
 
+## ★ The shortlist
+
+Chosen by the team on 19 December 2026. Each has its own file with the business model, data requirements and technical specifications.
+
+| Concept | What it does | Who pays first | First test |
+|---|---|---|---|
+| [**Ride Trigger with phone alerts**](shortlist/ride-trigger.md) | Tells people which nearby transit to take when a walk becomes dangerous, and funds a short ride when none is safe | City heat programs, and health plans for high-risk members | 50 riders, two frequent routes, four weeks |
+| [**Heat Minutes with Wait Button**](shortlist/heat-minutes-wait-button.md) | Shows agencies where riders wait in dangerous heat, using a post that also lets riders wait in the shade | Transit agencies | 30 site visits, then 10 stops for eight weeks |
+| [**Cool Swap**](shortlist/cool-swap.md) | Lends chilled packs that people swap during a shift or trip | Outdoor employers | 30 workers, one site, two weeks |
+
+**How they connect.** All three use heat minutes. The posts measure them, the alerts help people avoid them, and the packs reduce the harm from those that remain. Build the shared heat and transit data service once.
+
+**Suggested order.** Start recording the live bus feed now, because the first two need it and nobody archives it. Then run the Heat Minutes site visits. Cool Swap needs no software, so its trial can run alongside.
+
+Every other idea stays below. The "pick" notes in those sections are from before the shortlist.
+
+# All 25 ideas
+
 ## Our pick
 
 **Start with Heat Minutes, a planning tool for transit agencies.** It has a clear buyer, uses data we already checked, and produces the number every other idea here needs.
@@ -17,6 +35,8 @@
 Prices below are our starting guesses to test, not market research, except where a source is linked.
 
 ## 1. Heat Minutes: show agencies where riders wait in dangerous heat
+
+> ★ **Shortlisted.** See [the full concept](shortlist/heat-minutes-wait-button.md).
 
 **Problem.** Phoenix adds about 80 shade structures a year and lists 1,120 stops without a shelter. The order decides who waits 14 years.
 
@@ -59,6 +79,8 @@ Prices below are our starting guesses to test, not market research, except where
 **First test.** Ten sites on one busy route for a month. Count visits, purchases and any conflicts.
 
 ## 4. Ride Trigger: automatic rides when the walk becomes dangerous
+
+> ★ **Shortlisted.** See [the full concept](shortlist/ride-trigger.md).
 
 **Problem.** In the hottest areas 8.2% of households have no vehicle, against 3.2% in the coolest. Residents who can afford it already switch to ride-hail in summer. Alerts alone miss many dangerous days: 58% of 2025 heat deaths fell outside an excessive heat warning.
 
@@ -287,6 +309,8 @@ Added 19 December 2026. The 13 ideas above stay. Physical products suit this pro
 
 ## 14. Wait Button: shade yourself, and the bus still stops
 
+> ★ **Shortlisted.** See [the full concept](shortlist/heat-minutes-wait-button.md).
+
 **Problem.** Riders stand in full sun at the pole because drivers pass people they cannot see. At least three of the 63 general transit comments we coded describe being passed or skipped. Often there is shade from a wall or tree a few steps away.
 
 **Product.** A solar post with a large button, a bright light facing traffic and a sunlight-readable screen. Press it, step into the shade, and the light tells the driver someone is waiting. The screen and a chime give the real arrival time. No phone is needed.
@@ -330,6 +354,8 @@ Added 19 December 2026. The 13 ideas above stay. Physical products suit this pro
 **First test.** Ten cardboard-and-mesh mock-ups in late afternoon, with heat readings and rider feedback.
 
 ## 17. Cool Swap: borrow cold, return it at the next stop
+
+> ★ **Shortlisted.** See [the full concept](shortlist/cool-swap.md).
 
 **Problem.** Riders and outdoor workers have no way to carry cooling for the length of a trip or shift.
 

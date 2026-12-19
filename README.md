@@ -11,7 +11,8 @@ Preliminary research on one question: **how can a heat-ready city help its peopl
 | `index.html`, `site/` | The findings page (GitHub Pages, served from `main`) |
 | `src/` | Numbered scripts that collect and analyze the data |
 | `data/processed/` | Results behind every chart |
-| `research/` | Dataset shortlist and product directions |
+| `research/shortlist/` | The three shortlisted concepts in detail |
+| `research/` | Dataset shortlist, all product ideas and insurance financials |
 
 ## Sources
 
