@@ -1,0 +1,22 @@
+item,value,unit,period,source,url
+Phoenix transit operations spending,258802389,USD,FY2025 (Jul 2024-Jun 2025),City of Phoenix T2050 2025 Annual Progress Report p.35,https://www.phoenix.gov/content/dam/phoenix/publictransitsite/transportation-2050/2025_T2050_AnnualProgressReport_ENG.pdf
+Dial-a-Ride operations (part of the above),23747819,USD,FY2025,same,same
+Bus fare revenue,14638313,USD,FY2025,same,same
+Rail fare revenue,3045747,USD,FY2025,same,same
+Dial-a-Ride fare revenue,783869,USD,FY2025,same,same
+T2050 sales tax revenue,366801310,USD,FY2025,same,same
+T2050 sales tax revenue,376179399,USD,FY2024,same p.34,same
+Bus passenger facilities spending,4126520,USD,FY2025,same p.35,same
+Bus stop shade structures added,81,structures,FY2025,same,same
+Planned shade structures per year,80,structures,FY2026-FY2030,same,same
+Required farebox recovery,10,percent,FY2027-FY2028,A.R.S. 28-6353,https://www.azleg.gov/ars/28/06353.htm
+Required farebox recovery,15,percent,FY2029-FY2031,A.R.S. 28-6353,https://www.azleg.gov/ars/28/06353.htm
+Required farebox recovery,20,percent,FY2032 onward,A.R.S. 28-6353,https://www.azleg.gov/ars/28/06353.htm
+Projected yearly cost of heat: mortality,898000000,2021 USD,2020-2059 average (RCP 4.5),The Nature Conservancy / AECOM 2021 Table 4,https://www.nature.org/content/dam/tnc/nature/en/documents/TNC_EcoHeatAssement_AZ_Report.pdf
+Projected yearly cost of heat: labor productivity,855200000,2021 USD,2020-2059 average (RCP 4.5),same,same
+Projected yearly cost of heat: energy,115800000,2021 USD,2020-2059 average (RCP 4.5),same,same
+Projected yearly cost of heat: roads,4100000,2021 USD,2020-2059 average (RCP 4.5),same,same
+Projected yearly cost of heat: illness,3500000,2021 USD,2020-2059 average (RCP 4.5),same,same
+Outdoor worker days lost per year,41,days,by 2065 (13 historically),Federal Reserve Bank of San Francisco 2024,https://www.frbsf.org/research-and-insights/blog/community-development/2024/03/26/extreme-heats-impact-on-a-local-economy-phoenix-arizona/
+Outdoor worker earnings lost per year,5000,USD,by 2065,same,same
+Price of a new bus shelter,10000,USD,undated,KJZZ,https://kjzz.org/content/758205/qaz-when-does-phoenix-decide-replace-bus-stops

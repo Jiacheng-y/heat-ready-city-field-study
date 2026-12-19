@@ -1,6 +1,6 @@
 """Temperature evolution. NOAA GHCN-Daily (Sky Harbor, Casa Grande Natl Monument) and
 hourly ASOS observations for PHX in 2025 (Iowa Environmental Mesonet).
-Casa Grande Natl Monument is a small-town/desert station ~45 miles SE, used as the
+Casa Grande Natl Monument is a small-town/desert station ~40 miles SE, used as the
 less-urban comparison."""
 import io, json, pathlib
 import numpy as np, pandas as pd, requests

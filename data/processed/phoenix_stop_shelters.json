@@ -1,0 +1,9 @@
+{
+ "counts": {
+  "None": 73,
+  "Yes": 3166,
+  "No": 1120
+ },
+ "data_last_edited": "2026-10-27",
+ "source": "https://services2.arcgis.com/2t1927381mhTgWNC/arcgis/rest/services/BusStopsWAmenities/FeatureServer/0"
+}
