@@ -176,7 +176,7 @@ It would have paid in two of eleven years, and not in 2022 or 2025, when more th
 
 **Product.** A contract in which insurers fund shade, frequency or cooling on chosen corridors. We measure the drop in heat minutes, and an independent evaluator measures the drop in claims. Savings repay the insurers, and any extra funds the next corridor.
 
-**What is new.** We found no insurer funding shade this way. Health plans do already act on heat: [Aetna contacts at-risk members when dangerous heat is forecast](https://www.cvshealth.com/news/sustainability/cvs-health-study-shows-weather-based-outreach-can-help-reach-vulnerable-patients.html), and Cigna has covered [rides to cooling centers](https://newsroom.cigna.com/2022-07-29-As-Temperatures-Rise,-Cigna-Offers-Medicare-Advantage-Customers-Rides-To-Cooling-Centers-at-No-Extra-Cost).
+**What is new.** We found no insurer funding shade in return for a share of savings. Blue Shield of California has [paid for a large shade structure in Los Angeles](https://newsroom.ucla.edu/releases/shadela-marks-one-year-shade-policies-world-cup-beyond) as philanthropy. Health plans do already act on heat: [Aetna contacts at-risk members when dangerous heat is forecast](https://www.cvshealth.com/news/sustainability/cvs-health-study-shows-weather-based-outreach-can-help-reach-vulnerable-patients.html), and Cigna has covered [rides to cooling centers](https://newsroom.cigna.com/2022-07-29-As-Temperatures-Rise,-Cigna-Offers-Medicare-Advantage-Customers-Rides-To-Cooling-Centers-at-No-Extra-Cost).
 
 **Business model.** A fee for measurement, plus a success fee when savings are confirmed.
 
@@ -271,3 +271,108 @@ It would have paid in two of eleven years, and not in 2022 or 2025, when more th
 Heat Minutes is still the first thing to build, because both depend on it. The cheapest bold idea to try alone is **Cool Hours**: it needs no new infrastructure and one willing clinic.
 
 Our checks for competitors were short web searches, so do a proper review before claiming any of these is first.
+
+# Hardware ideas
+
+Added 19 December 2026. The 13 ideas above stay. Physical products suit this problem because the heat is physical: an app cannot shade anyone, and phones fail in the sun.
+
+| Idea | Who pays | What is new | Cost to prototype (our guess) |
+|---|---|---|---|
+| 14. Wait Button | Transit agencies | Lets riders wait in nearby shade without missing the bus | Under $1,000 each |
+| 15. Body-Heat Meter | Cities, insurers | Measures what a waiting person feels, and how many are waiting | About $200 to $500 each |
+| 16. Afternoon Panel | Cities, shelter owners | Fixes existing shelters for the low evening sun | $1,000 to $3,000 each |
+| 17. Cool Swap | Employers, agencies, sponsors | Cooling packs shared like power banks | $10,000 for a small station |
+| 18. Roaming Shade | Cities, event hosts | Shade that moves to where the danger is each week | $5,000 to $15,000 each |
+| 19. Night-Charged Bench | Cities, research funders | Makes cold overnight and gives it back at 5 pm | $10,000 or more each |
+
+## 14. Wait Button: shade yourself, and the bus still stops
+
+**Problem.** Riders stand in full sun at the pole because drivers pass people they cannot see. At least three of the 63 general transit comments we coded describe being passed or skipped. Often there is shade from a wall or tree a few steps away.
+
+**Product.** A solar post with a large button, a bright light facing traffic and a sunlight-readable screen. Press it, step into the shade, and the light tells the driver someone is waiting. The screen and a chime give the real arrival time. No phone is needed.
+
+**What is new.** Simple [press-to-flash beacons](https://carmanah.com/uncategorized/investor-solar-lights-help-buses-find-riders/) have existed for about 20 years, made to help drivers see riders in the dark. One early pilot listed them at $400 each. Ours is built for daytime heat, shows live arrivals, and records each press. That gives agencies something they lack: how long people waited, and every time a bus drove past a lit button.
+
+**Business model.** Sell or lease the post, plus a monthly fee per stop for the data. At a guessed $3,000 each, all 1,120 unsheltered Phoenix stops would cost about $3.4 million, against $11 to $57 million for shelters. It complements shelters and does not replace them.
+
+**Riskiest assumption.** There is usable shade within a few steps, and drivers respond to the light.
+
+**First test.** Ten stops with nearby shade, one month. Count where people stand and how often buses pass them, before and after.
+
+## 15. Body-Heat Meter: measure what a person feels
+
+**Problem.** Airport temperature misses sun and hot pavement, which matter most to someone standing still.
+
+**Product.** A small solar unit on the stop pole that measures heat from all directions, plus humidity and wind. It counts people without keeping images, and sends heat minutes every few minutes.
+
+**What is new.** The science exists. Researchers at Arizona State University built [MaRTiny](https://www.frontiersin.org/articles/10.3389/fenvs.2022.866240/full) for under $200 in parts, and it counts people in sun and shade. We would work with them to make it tough, easy to maintain and accurate enough to audit.
+
+**Why it matters.** It supplies independent evidence for Exposure Cover (idea 6) and before-and-after proof for every shade project.
+
+**Business model.** Yearly fee per sensor, including upkeep. Insurers and grant programs pay for verified reports.
+
+**Riskiest assumption.** Cheap sensors stay accurate through dust, theft and 115°F days, and the public accepts people counting.
+
+**First test.** Place five units beside a research-grade station through one summer.
+
+## 16. Afternoon Panel: fix the shelters already there
+
+**Problem.** About 3,200 Phoenix stops have a shelter. A roof helps at noon, but the low evening sun comes in from the side, just when people travel home.
+
+**Product.** A bolt-on side panel matched to each stop's direction, made of angled slats that block late sun, let wind through and keep the driver's view clear. Shade Twin (idea 10) picks the shape.
+
+**What is new.** It upgrades a shelter in an hour or so, with no new foundation. The software designs each panel from a few standard parts.
+
+**Business model.** Sell panels and fitting to cities and to the companies that run ad shelters. A sponsor's name can pay for some.
+
+**Riskiest assumption.** Panels keep sightlines, wheelchair access and personal safety. Many riders already feel unsafe at stops.
+
+**First test.** Ten cardboard-and-mesh mock-ups in late afternoon, with heat readings and rider feedback.
+
+## 17. Cool Swap: borrow cold, return it at the next stop
+
+**Problem.** Riders and outdoor workers have no way to carry cooling for the length of a trip or shift.
+
+**Product.** Stations at transit hubs lend neck wraps or vest packs that stay cool for a set time. Tap a transit card, take one, and return it at any station, where it is cleaned and chilled again.
+
+**What is new.** It works like shared power banks, but for cold. Swapping matters: in one small trial, [replacing a spent cooling vest reduced strain, while keeping it on could make strain worse](https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2020.573521/full). That trial involved bomb disposal suits, not bus riders.
+
+**Business model.** Employers pay per worker, which is the stronger market. Agencies or sponsors fund free use for riders.
+
+**Riskiest assumption.** People return the packs and trust that they are clean.
+
+**First test.** One construction site, 30 workers, two weeks, with an ice chest in place of a machine.
+
+## 18. Roaming Shade: move shade to where it is needed this week
+
+**Problem.** At 80 structures a year, some stops wait 14 years. Construction, detours and events also create new hot waits overnight.
+
+**Product.** A towable shade canopy with seats, water and solar power that sets up without digging. Each week Heat Minutes picks where it goes.
+
+**What is new.** Portable shade exists. Phoenix tested [nine temporary installations](https://www.phoenix.gov/newsroom/arts-news/phoenix-office-of-arts-and-culture-shares-isombra--experiments-i.html), some held by ground screws instead of foundations, with surface cooling of up to 46°F. The new part is moving it by data and using each stay to learn where permanent shade should go.
+
+**Business model.** Lease a fleet by the season, including moves and upkeep. Rent to events out of season.
+
+**Riskiest assumption.** Permits, storm winds and sidewalk space. Monsoon gusts make anchoring the hard engineering problem.
+
+**First test.** Rent two ordinary canopies and move them weekly between six stops.
+
+## 19. Night-Charged Bench: store the cold of 5 am for 5 pm
+
+**Problem.** Air cannot be cooled outdoors, and air-conditioned stops are costly to run.
+
+**Product.** A bench with an insulated tank that chills at night, when power demand is low. In late afternoon it cools the seat and backrest, so riders lose heat by touch.
+
+**What is new.** Most shelter work cools the roof. A Tempe trial of [roof film with Arizona State University](https://www.abc15.com/weather/impact-earth/asu-testing-new-material-to-make-tempe-bus-stops-cooler) is one example. This cools the person directly.
+
+**Business model.** Early units need a research grant. Later, sell to cities, campuses, hospitals and theme parks, and earn from the utility for using power at night.
+
+**Riskiest assumption.** It cools people enough to justify the price and upkeep. This is the least proven idea here.
+
+**First test.** One bench with ice water in hidden tubing, compared with a normal bench at 5 pm. Measure skin temperature and comfort with volunteers and a health adviser.
+
+## Hardware pick
+
+**Start with Wait Button, with the Body-Heat Meter inside the same post.** The button helps riders from the first day. The meter collects the data that Heat Minutes, Heat Dispatcher and Exposure Cover need, including the stop-level waits that no public dataset has. It also gives the company something hard to copy: its own data.
+
+**What hardware costs us.** It needs cash up front, city permits, repairs, and parts that survive 115°F and vandalism. Agencies buy slowly. Keep it to one simple post, lease it, and prove it at ten stops before making more. All costs in this section without a link are our guesses.
