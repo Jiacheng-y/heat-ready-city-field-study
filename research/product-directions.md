@@ -376,3 +376,127 @@ Added 19 December 2026. The 13 ideas above stay. Physical products suit this pro
 **Start with Wait Button, with the Body-Heat Meter inside the same post.** The button helps riders from the first day. The meter collects the data that Heat Minutes, Heat Dispatcher and Exposure Cover need, including the stop-level waits that no public dataset has. It also gives the company something hard to copy: its own data.
 
 **What hardware costs us.** It needs cash up front, city permits, repairs, and parts that survive 115°F and vandalism. Agencies buy slowly. Keep it to one simple post, lease it, and prove it at ten stops before making more. All costs in this section without a link are our guesses.
+
+# Ideas for hot nights
+
+Added 19 December 2026. The 19 ideas above stay.
+
+## Why night needs its own products
+
+Phoenix nights are warming about two and a half times as fast as its days. In summer 2025, 79% of midnight readings were still at or above 90°F. As the heat stays, most of the help goes home:
+
+| Hour | Summer 2025 readings at 90°F or more | Scheduled transit stop departures | Listed cooling sites open |
+|---|---|---|---|
+| 5 pm | 98% | 23,751 | 42 of 59 |
+| 8 pm | 96% | 16,539 | 0 of 59 |
+| Midnight | 79% | 1,001 | 0 of 59 |
+| 2 am | 65% | 15 | 0 of 59 |
+| 5 am | 35% | 14,852 | 2 of 59 |
+
+Transit is the November 2026 Wednesday schedule, and cooling sites are from the regional public list for 2026. **That list is incomplete.** It leaves out at least the city's [24-hour center at 20 W. Jackson St.](https://www.phoenix.gov/newsroom/heat-news/city-of-phoenix-unveils-robust-2026-heat-response-plan.html), so some help exists that the list does not show. Someone searching at midnight would not find it there either. The code is in [`src/11_night_gap.py`](../src/11_night_gap.py).
+
+Two more facts shape these ideas:
+
+- **Indoors, the failure is the air conditioner.** In 2025, 94% of people who died of heat indoors had a unit, and [72% of those units were not working](https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6510).
+- **Emergencies continue after closing time.** City officials found that [about a third of heat-related 911 calls came when most relief sites were closed](https://www.kunc.org/2024-05-21/phoenix-is-making-changes-to-cooling-centers-to-protect-more-people-from-heat). That was reported in 2024, before later changes to hours.
+
+| Idea | Type | Who pays | What is new |
+|---|---|---|---|
+| 20. AC Guardian | Sensor and AI | Utilities, health plans, landlords | Spots a failing AC before bedtime and sends help that night |
+| 21. Night Fleet | Service and AI | Transit agency, city | Parked buses become moving cool rooms |
+| 22. Cool Room Tonight | Marketplace | City, health plans, insurance | Unsold hotel rooms become emergency bedrooms |
+| 23. Sleep Cool Kit | Hardware | Health plans, aid groups | Cools the bed instead of the home |
+| 24. After-Dark Routes | App and street lights | City, agencies, employers | Makes the cooler hours safer to walk |
+| 25. Heat Harvester | Hardware | Utilities, building owners | Turns AC waste heat into hot water instead of street heat |
+
+## 20. AC Guardian: catch the failure before bedtime
+
+**Problem.** A broken AC at 9 pm can be deadly by morning, and nobody else knows. Nearly half of 2025's indoor heat deaths were found during a welfare check.
+
+**Product.** A plug-in sensor, or smart meter data shared with consent, watches how the home cools. When it sees the AC struggling, it calls the resident. If nobody fixes it by evening, it sends a loaner unit, a repair, or a ride to a cool room that night.
+
+**What is new.** Utilities run [smart thermostat programs to protect the grid](https://www.canarymedia.com/articles/grid-edge/smart-thermostats-are-helping-arizonas-grid-ride-out-brutal-heat). We found none in Arizona that watches for failure to protect the person.
+
+**Business model.** Health plans or utilities pay per home per summer. Landlords pay for whole buildings. Repair firms pay for confirmed jobs.
+
+**Riskiest assumption.** The signal is clear enough. An AC that is off to save money looks like one that is broken, and both need help, but different help.
+
+**First test.** Sensors in 50 homes of older adults for one summer, through a community group. Count failures found and how many hours' warning it gave.
+
+## 21. Night Fleet: cool rooms that move
+
+**Problem.** Departures fall 96% between 5 pm and midnight. Many air-conditioned buses sit in yards while people sleep outside or in hot homes.
+
+**Product.** A few buses run slow loops overnight with dim lights, water and a trained attendant. Riders can rest, cool down or get to a 24-hour center. AI picks each night's loop from heat, calls and requests.
+
+**What is new.** Phoenix has [parked a bus downtown as a cooling center by day](https://www.abc15.com/news/local-news/city-of-phoenix-using-buses-as-cooling-center-during-extreme-heat-days). We found no overnight version that travels to people and also carries them somewhere.
+
+**Business model.** A contract with the city or transit agency per night of service. Exposure Cover (idea 6) could pay for extra nights. At Phoenix's average of about $6 a mile, five buses covering 70 miles a night would cost roughly $2,100 a night before attendants and night pay.
+
+**Riskiest assumption.** Drivers and attendants can be found at night, and riders and staff feel safe. Buses also need nightly cleaning and charging or fueling.
+
+**First test.** Two buses, ten of the hottest nights, one loop between places with many late heat calls.
+
+## 22. Cool Room Tonight: use empty hotel rooms
+
+**Problem.** Families whose AC fails at night have few options. Cooling centers are mostly for daytime, and some people avoid shelters.
+
+**Product.** Hotels list unsold rooms each evening at a set low rate. When AC Guardian, a clinic or a 911 nurse line confirms a need, the system books the nearest room and a ride in minutes.
+
+**What is new.** It matches summer's empty rooms with summer's need. Arizona hotels were [about 56% full in July 2025](https://tourism.az.gov/wp-content/uploads/2025/08/Arizona-Lodging-July-2025.pdf) statewide. Phoenix's own figure still needs checking.
+
+**Business model.** A booking fee per night, paid by the city, health plan or insurance payout. Guests pay nothing.
+
+**Riskiest assumption.** Hotels will accept referrals without turning people away unfairly. Clear rules and damage cover are needed.
+
+**First test.** Three hotels and one referral partner for July.
+
+## 23. Sleep Cool Kit: cool the bed, not the house
+
+**Problem.** Some people cannot afford to run AC all night, and mobile homes are hard to keep cool.
+
+**Product.** A water-cooled pad, a fan and a battery that run through a power cut. It tracks room temperature and tells the user to leave when the room gets too hot for the kit to be safe.
+
+**What is new.** Lab tests with a heated test dummy found that [simple sleep cooling cut heat exposure by 69% to 91%](https://doaj.org/article/73d00ff0ef984746a2893c21244d90ec), using far less energy than AC. The new part is lending it as health equipment, with a built-in limit.
+
+**Business model.** Health plans and aid groups lease kits by the season. Cool Swap (idea 17) can handle cleaning and returns.
+
+**Riskiest assumption.** It is safe. Fans can harm people in very hot rooms, and a kit could persuade someone to stay when they should leave.
+
+**First test.** A supervised sleep lab study before any home use.
+
+## 24. After-Dark Routes: make the cooler hours usable
+
+**Problem.** People move trips to dawn or night to avoid heat, but the streets can feel unsafe then. In our sample, safety was one of the three most common complaints in general transit comments.
+
+**Product.** It shows when each route has cooled enough to walk, and picks lit, busier streets with working crossings. Street lights brighten as someone approaches, then dim.
+
+**What is new.** Shade tools stop being useful at sunset, when pavement and walls are still giving off heat. This works on the heat that remains, plus light.
+
+**Business model.** Cities pay for lighting control, which can save energy. Employers with night shifts pay for staff access.
+
+**Riskiest assumption.** It improves safety and does not just shift risk or label neighborhoods as dangerous. Use light and traffic data, not crime scores.
+
+**First test.** Walk six routes near one light rail station at 9 pm and midnight with a heat meter and a light meter.
+
+## 25. Heat Harvester: stop the AC from heating the street
+
+**Problem.** AC moves heat from homes to the air outside. In one model of a Phoenix heat wave, that [raised night temperatures by more than 1°C (about 2°F) in some areas](https://news.asu.edu/20140514-ac-nighttime-temps).
+
+**Product.** An add-on that sends AC waste heat into a building's hot water tank or pool, with software that runs a whole block together.
+
+**What is new.** Heat recovery is an old idea, usually sold to save energy. This measures and sells the cooler street.
+
+**Business model.** Utilities pay rebates for lower demand, and owners save on water heating. A city could pay per block cooled.
+
+**Riskiest assumption.** Enough heat has somewhere to go. On a July night a home makes far more waste heat than its hot water needs, so laundries, hotels and pools are better first customers.
+
+**First test.** One apartment building with shared hot water. Measure energy saved first, then street temperature.
+
+## Night pick
+
+**AC Guardian has the strongest evidence**, because a unit that was not working was present in about two-thirds of 2025 indoor heat deaths. **Night Fleet fits our movement question best.** Together with Cool Room Tonight they form one service: notice the failure, send the ride, open a cool bed.
+
+**A free first step:** put accurate overnight hours and the 24-hour center on the regional cooling map, and ask 911 for heat calls by hour.
+
+Night should also count in Heat Minutes and Exposure Cover. In our test of 2015 to 2025, the number of nights that stayed at 90°F or above followed yearly deaths slightly more closely than the airport trigger did. Eleven years is too short to prove it.
