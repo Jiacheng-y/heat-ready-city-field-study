@@ -77,7 +77,25 @@
 
 <section id="next"><h2>Where this points</h2>
 <p>The gap is not another temperature map. It is knowing, trip by trip, how long someone will be in the heat, and giving that number to the people who set schedules, place shelters and plan shifts.</p>
-<!--NEXT--></section>
+<h3>Data that can answer it</h3>
+<p>Six free datasets can be joined to estimate how long riders wait in dangerous heat at each stop.</p>
+<div class="scroll"><table><tr><th>Dataset</th><th>What it adds</th><th>Main gap</th></tr>
+<tr><td><a href="https://www.phoenixopendata.com/dataset/valley-metro-bus-schedule">Valley Metro schedule</a></td><td>Expected wait at each stop and hour</td><td>Current schedule only</td></tr>
+<tr><td><a href="https://www.phoenixopendata.com/dataset/general-transit-feed-specification">Valley Metro live feed</a></td><td>Late, early and missing buses</td><td>No public archive; must be recorded</td></tr>
+<tr><td><a href="https://services2.arcgis.com/2t1927381mhTgWNC/arcgis/rest/services/BusStopQuarterlyRidership/FeatureServer/0">Ridership by stop</a></td><td>How many people wait</td><td>Public file ends in fiscal 2024</td></tr>
+<tr><td><a href="https://services2.arcgis.com/2t1927381mhTgWNC/arcgis/rest/services/BusStopsWAmenities/FeatureServer/0">Stops with amenities</a></td><td>Which stops have a shelter</td><td>Shade itself is not recorded</td></tr>
+<tr><td><a href="https://www.weather.gov/documentation/services-web-api">National Weather Service API</a></td><td>Hourly heat forecasts, including HeatRisk</td><td>Too coarse for one street</td></tr>
+<tr><td><a href="https://services1.arcgis.com/MdyCMZnX1raZ7TS3/arcgis/rest/services/HRN_Public_view/FeatureServer/0">Heat Relief Network</a></td><td>Cooling sites and opening hours</td><td>Changes every season</td></tr></table></div>
+<p class="src">The <a href="https://github.com/Jiacheng-y/heat-ready-city-field-study/blob/main/research/datasets.md">full shortlist</a> adds eight more and four to request.</p>
+<h3>Five product directions</h3>
+<div class="scroll"><table><tr><th>Idea</th><th>What it does</th><th>Who pays</th></tr>
+<tr><td><strong>Heat Minutes</strong> (our pick)</td><td>Ranks stops and schedule changes by the rider time in dangerous heat they would save</td><td>Transit agencies, by subscription</td></tr>
+<tr><td><strong>Leave Now</strong></td><td>Texts riders when to leave an air-conditioned place for a bus that is really coming</td><td>Agencies, universities and employers, per rider</td></tr>
+<tr><td><strong>Cool Waits</strong></td><td>Turns businesses near stops into waiting rooms with live arrivals</td><td>Businesses and sponsors</td></tr>
+<tr><td><strong>Ride Trigger</strong></td><td>Switches on ride credits when a person's walk becomes dangerous</td><td>Cities, health plans and funders</td></tr>
+<tr><td><strong>Commute-Aware Shifts</strong></td><td>Plans work hours around the heat of the commute as well as the job</td><td>Employers, per worker</td></tr></table></div>
+<p class="src">Arizona State University already offers an open-source shady route finder, <a href="https://news.asu.edu/20260610-environment-and-sustainability-new-cool-routes-app-maps-shadiest-routes-your-walk">Cool Routes</a>, so we do not suggest building another. Business models, risks and first tests are in <a href="https://github.com/Jiacheng-y/heat-ready-city-field-study/blob/main/research/product-directions.md">product directions</a>.</p>
+</section>
 
 <section id="method"><h2>Methods and limits</h2>
 <ul><li><strong>Same year.</strong> Everything compared side by side uses 2025. History charts end in 2025. Bus shelters (2026), fiscal years and published studies are marked where they appear and are not combined with the 2025 data.</li>
