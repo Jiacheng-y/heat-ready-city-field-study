@@ -61,6 +61,8 @@ One study of a national insurer's members puts the extra yearly cost of heat at 
 
 That is generous, because it assumes 100 stops could help all 100,000 members. Members also change plans, and rival insurers would benefit for free. In 2025 Maricopa County residents had 705 hospital admissions and 2,272 emergency visits [coded as heat illness](https://www.azdhs.gov/documents/preparedness/epidemiology-disease-control/extreme-weather/pubs/heat-related-illness-emergency-department-and-inpatient-admissions-in-arizona-by-year-2021-2025.pdf), across all insurers. Injury insurers have even less reason: workers' compensation paid for only 3.4% of the state's heat emergency visits.
 
+Goodwill is a separate route. Blue Shield of California [donated a large shade structure in Los Angeles](https://newsroom.ucla.edu/releases/shadela-marks-one-year-shade-policies-world-cup-beyond), so an insurer may sponsor shade even when the savings do not cover it.
+
 **A better version.** Public money builds the shade. Health plans pay for targeted help, such as rides and check-in calls for their highest-risk members, where they keep the savings.
 
 ## What would give insurers a stronger reason
