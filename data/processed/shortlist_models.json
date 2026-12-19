@@ -1,0 +1,68 @@
+{
+ "stops_ranked": 844,
+ "boardings_unsheltered_pct": 9.1,
+ "cumulative_share_pct": {
+  "10": 19,
+  "50": 46,
+  "80": 57,
+  "100": 63,
+  "200": 79
+ },
+ "unsheltered_wait_hours_per_weekday": 769,
+ "median_wait": 15.0,
+ "access_5pm": {
+  "any_stop_half_mile": 61,
+  "every15_half_mile": 29,
+  "stop_half_to_3_miles": 25,
+  "beyond_3_miles": 14
+ },
+ "ride_trigger": {
+  "low": {
+   "rides": 370,
+   "ride_cost": 3700,
+   "platform": 30000,
+   "per_member": 33.7
+  },
+  "base": {
+   "rides": 1110,
+   "ride_cost": 13320,
+   "platform": 30000,
+   "per_member": 43.3
+  },
+  "high": {
+   "rides": 2775,
+   "ride_cost": 41625,
+   "platform": 30000,
+   "per_member": 71.6
+  }
+ },
+ "wait_button": {
+  "10_stops": {
+   "hardware": 30000,
+   "data_per_year": 3000,
+   "five_year": 45000
+  },
+  "80_stops": {
+   "hardware": 240000,
+   "data_per_year": 24000,
+   "five_year": 360000
+  },
+  "1120_stops": {
+   "hardware": 3360000,
+   "data_per_year": 336000,
+   "five_year": 5040000
+  }
+ },
+ "cool_swap_site": {
+  "capital": 23500,
+  "yearly_running": 14050,
+  "yearly_cost_3yr": 21883,
+  "breakeven_per_worker_shift": 2.19,
+  "revenue_at_3_dollars": 30000
+ },
+ "cool_pack_physics": {
+  "wh_per_kg": 55.6,
+  "minutes_at_50W_per_kg": 67,
+  "kwh_heat_per_300kg_day": 33.3
+ }
+}

@@ -1,0 +1,101 @@
+StopID,stop_name,stop_desc,stop_lat,stop_lon,board,wait,wait_minutes_per_weekday
+2837,Central Av & Van Buren St,NB Central Av & NS Van Buren St,33.451139,-112.073730,58.3,23.8,1386.4
+6134,Van Buren St & Central Av,WB Van Buren St & NS Central Av,33.451514,-112.073504,98.0,13.0,1274.0
+348,Montebello/19th Av TC,Montebello/19th Av TC (Bay 1),33.519568,-112.098792,71.0,15.7,1110.5
+8984,Central Av & Polk St,NB Central Av & NS Polk St,33.452201,-112.073730,62.8,15.0,942.4
+6680,I-17 Frontage Rd & Thelda Williams TC,SB I-17 Frontage Rd & AT Thelda Williams TC (Bay 11),33.574678,-112.117554,24.6,30.0,736.8
+20,Sunnyslope TC,Sunnyslope TC (Bay 3 north side),33.567126,-112.068802,43.6,16.4,713.6
+8759,Montebello/19th Av TC,Montebello/19th Av TC (Bay 2),33.519478,-112.098633,47.0,15.0,704.7
+3,Sunnyslope TC,Sunnyslope TC (Bay 5 south side),33.567024,-112.068692,40.6,15.0,609.6
+4110,44th St & Camelback Rd,SB 44th St & FS Camelback Rd,33.508961,-111.986888,34.4,17.1,589.0
+3781,1st Av & Van Buren St,SB 1st Av & NS Van Buren St,33.451681,-112.075249,51.1,11.4,580.4
+9290,44th St PHX Sky Train Station,44th St PHX Sky Train Station (North Bays),33.447193,-111.990026,36.6,15.0,548.8
+4,Sunnyslope TC,Sunnyslope TC (Bay 6 south side),33.567019,-112.068912,35.7,15.0,535.5
+2214,35th Av & Monterosa Av,NB 35th Av & FS Monterosa Av,33.496901,-112.134058,69.3,7.5,520.0
+1948,15th Av & Van Buren St,NB 15th Av & FS Van Buren St,33.451717,-112.091177,32.4,15.0,485.4
+20085,Lower Buckeye Rd & 99th Av,EB Lower Buckeye Rd & FS 99th Av,33.420957,-112.271598,30.6,15.0,459.6
+7488,19th Av & Buckeye Rd,NB 19th Av & FS Buckeye Rd,33.437219,-112.099844,58.3,7.8,456.6
+8233,Greenway Pkwy & Waltann Ln,EB Greenway Pkwy & FS Waltann Ln,33.628132,-112.025331,29.7,15.0,445.0
+1528,Northern Av & 27th Av,EB Northern Av & FS 27th Av,33.552991,-112.116507,27.9,15.0,418.2
+983,Sunnyslope TC,Sunnyslope TC (Bay 2 north side),33.567127,-112.069078,34.9,11.7,409.8
+1186,Camelback Rd & 43rd Av,EB Camelback Rd & FS 43rd Av,33.509299,-112.150880,60.4,6.7,402.8
+1181,Camelback Rd & 59th Av,EB Camelback Rd & FS 59th Av,33.509436,-112.185692,60.1,6.7,400.4
+9582,Desert Sky TC,Desert Sky TC (Bay 2 east side),33.479107,-112.228476,26.6,15.0,398.8
+5848,Roosevelt St & 16th St,WB Roosevelt St & FS 16th St,33.458793,-112.048202,21.0,18.8,393.4
+1177,Camelback Rd & 51st Av,EB Camelback Rd & FS 51st Av,33.509309,-112.168181,57.0,6.7,379.7
+6188,Washington St & 12th St,WB Washington St & FS 12th St,33.448387,-112.056764,22.4,15.7,350.0
+9,Sunnyslope TC,Sunnyslope TC (Bay 4 north side),33.567123,-112.068585,20.9,15.0,313.4
+851,University Dr & 42nd St,EB University Dr & FS 42nd St,33.421787,-111.990749,20.1,15.0,300.9
+5417,Bethany Home Rd & 16th St,WB Bethany Home Rd & FS 16th St,33.523832,-112.048274,19.8,15.0,297.6
+6851,Northern Av & 27th Av,WB Northern Av & FS 27th Av,33.553229,-112.117461,18.9,15.0,284.1
+1936,15th Av & Pierce St,NB 15th Av & FS Pierce St,33.456134,-112.091158,18.8,15.0,282.6
+2328,43rd Av & Dunlap Av,NB 43rd Av & FS Dunlap Av,33.568438,-112.151494,18.7,15.0,280.4
+2014,Desert Sky TC,Desert Sky TC (Bay 4 east side),33.478647,-112.228558,12.8,20.5,262.3
+5801,Northern Av & 12th St,WB Northern Av & FS 12th St,33.553118,-112.056994,17.4,15.0,260.8
+3678,16th St & Bethany Home Rd,SB 16th St & FS Bethany Home Rd,33.523198,-112.047600,24.5,10.6,259.6
+3703,16th St & Van Buren St,SB 16th St & FS Van Buren St,33.450853,-112.047834,28.1,9.2,259.2
+3686,16th St & Highland Av,SB 16th St & FS Highland Av,33.505173,-112.047661,32.0,7.8,250.2
+6853,Northern Av & 35th Av,WB Northern Av & FS 35th Av,33.553255,-112.135012,16.6,15.0,249.4
+1799,University Wy & 47th Av,EB University Wy & NS 47th AV,33.609224,-112.160494,16.6,15.0,249.2
+890,Van Buren St & 3rd St,EB Van Buren St & FS 3rd St,33.451288,-112.069235,26.4,9.3,246.3
+4339,7th St & Bethany Home Rd,SB 7th St & FS Bethany Home Rd,33.523337,-112.065131,29.6,8.2,241.8
+7042,Thunderbird Rd & 35th Av,WB Thunderbird Rd & FS 35th Av,33.611001,-112.134377,16.0,15.0,240.4
+1149,Cactus Rd & 28th Dr,EB Cactus Rd & FS 28th Dr,33.596271,-112.119652,15.4,15.0,231.8
+3869,28th Dr & Cactus Rd,SB 28th Dr & FS Cactus Rd,33.595886,-112.120225,26.7,8.6,228.6
+9580,Thomas Rd & Desert Sky TC,EB Thomas Rd & AT Desert Sky TC,33.479831,-112.228542,26.3,8.2,215.0
+3684,16th St & Glendale Av,SB 16th St & FS Glendale Av,33.537821,-112.047599,24.6,8.2,200.9
+2659,7th St & Roosevelt St,NB 7th St & FS Roosevelt St,33.459145,-112.065058,24.6,8.2,200.9
+1373,Desert Sky TC,Desert Sky TC (Bay 7 west side),33.479273,-112.228784,13.0,15.0,194.7
+270,Camelback Rd & 7th St,EB Camelback Rd & FS 7th St,33.509125,-112.064386,30.3,6.4,194.6
+3942,32nd St & Yale St,SB 32nd St & FS Yale St,33.476550,-112.013042,9.5,20.0,190.0
+3567,Phoenix Zoo,Phoenix Zoo,33.453345,-111.948022,11.1,17.1,189.9
+3930,32nd St & Oak St,SB 32nd St & FS Oak St,33.472698,-112.013036,9.5,20.0,189.4
+20055,1st Av & Fillmore St,SB 1st Av & FS Fillmore St,33.454368,-112.075265,16.4,11.5,188.7
+4924,48th St & Broadway Rd,SB 48th St & FS Broadway Rd,33.406741,-111.978498,12.5,15.0,187.5
+4107,44th St & 2600 North,SB 44th St & FS 2600 North,33.476282,-111.987191,12.3,15.0,184.6
+1902,12th St & Camelback Rd,NB 12th St & FS Camelback Rd,33.509944,-112.056134,12.2,15.0,183.3
+4522,Central Av & Indian School Rd,SB Central Av & FS Indian School Rd,33.494338,-112.073973,23.2,7.8,181.6
+1179,Camelback Rd & 55th Av,EB Camelback Rd & FS 55th Av,33.509416,-112.177050,27.0,6.7,180.2
+2375,44th St & Campbell Av,NB 44th St & FS Campbell Av,33.502690,-111.986700,11.9,15.0,178.6
+2195,32nd St & Palm Ln,NB 32nd St & FS Palm Ln,33.469739,-112.012803,10.8,16.4,176.4
+1025,Bell Rd & 11th Av,EB Bell Rd & FS 11th Av,33.640037,-112.086710,11.6,15.0,174.1
+20076,43rd Av & Lower Buckeye Rd,NB 43rd Av & FS Lower Buckeye Rd,33.423047,-112.151688,11.6,15.0,173.4
+2611,7th Av & Hadley St,NB 7th Av & FS Hadley St,33.439688,-112.082436,11.4,15.0,171.6
+1912,12th St & McDowell Rd,NB 12th St & FS McDowell Rd,33.466344,-112.056258,11.3,15.0,169.6
+394,Hatcher Rd & 7th St,EB Hatcher Rd & FS 7th St,33.571322,-112.064708,8.8,18.9,167.3
+3195,24th St & Roeser Rd,NB 24th St & FS Roeser Rd,33.400396,-112.029760,19.4,8.6,166.1
+878,Van Buren St & 11th St,EB Van Buren St & FS 11th St,33.451264,-112.058379,16.1,10.3,165.5
+5993,Thomas Rd & 52nd St,WB Thomas Rd & FS 52nd St,33.480158,-111.970340,17.7,9.0,159.3
+98,Bell Rd & 40th St,EB Bell Rd & FS 40th St,33.640519,-111.995757,10.6,15.0,158.2
+2770,Cave Creek Rd & Mountain View Rd,NB Cave Creek Rd & FS Mountain View Rd,33.575390,-112.057342,10.5,15.0,158.0
+3668,15th Av & Peoria Av,SB 15th Av & FS Peoria Av,33.581706,-112.091344,10.5,15.0,157.8
+9137,24th St/Baseline PNR,24th St/Baseline PNR (Bay 3),33.379397,-112.029404,5.6,28.1,157.2
+5856,Roosevelt St & 28th St,WB Roosevelt St & FS 28th St,33.458646,-112.021984,8.3,18.8,156.2
+1980,Desert Sky TC,Desert Sky TC (Bay 1 east side),33.479338,-112.228434,10.3,15.0,155.1
+2776,Cave Creek Rd & Sweetwater Av,NB Cave Creek Rd & FS Sweetwater Av,33.604637,-112.036516,10.3,15.0,155.0
+1180,Camelback Rd & 57th Av,EB Camelback Rd & FS 57th Av,33.509446,-112.181639,23.2,6.7,154.6
+4998,7th St & Sunland Av,SB 7th St & NS Sunland Av,33.396364,-112.064800,19.0,8.1,153.6
+6513,Cheryl Dr & 3161 West,WB Cheryl Dr & AT 3161 West,33.577380,-112.127698,14.4,10.6,152.3
+536,Paradise Valley CC,Paradise Valley CC (west side),33.651665,-112.012682,10.1,15.0,151.6
+1630,Southern Av & 7th Av,EB Southern Av & FS 7th Av,33.392127,-112.081366,15.1,10.0,150.8
+8834,South Mountain CC North,South Mountain CC North,33.383572,-112.033476,5.0,30.0,148.5
+1378,19th Av & Jefferson St,NB 19th Av & FS Jefferson St,33.447569,-112.099993,18.7,7.8,146.0
+3671,15th Av & San Miguel Av,SB 15th Av & FS San Miguel Av,33.519221,-112.091279,9.7,15.0,145.0
+3261,7th St & Mohave St,NB 7th St & FS Mohave St,33.431738,-112.064936,17.5,8.2,142.9
+2175,32nd St & Fillmore St,NB 32nd St & NS Fillmore St,33.455038,-112.012787,8.6,16.4,140.9
+20093,Lower Buckeye Rd & 85th Av,EB Lower Buckeye Rd & FS 85th Av,33.422427,-112.242467,9.1,15.0,137.1
+1376,Desert Botanical Gardens,Desert Botanical Gardens,33.463502,-111.944216,8.3,16.4,136.0
+896,Van Buren St & 7th St,EB Van Buren St & FS 7th St,33.451257,-112.064694,17.3,7.8,135.6
+6958,Southern Av & 7th Av,WB Southern Av & FS 7th Av,33.392319,-112.082973,14.6,9.0,131.3
+6427,Cactus Rd & 28th Dr,WB Cactus Rd & FS 28th Dr,33.596506,-112.119731,8.7,15.0,130.4
+9076,Baseline Rd & 71st Av,EB Baseline Rd & FS 71st Av,33.377250,-112.210665,8.3,15.0,125.0
+5984,Thomas Rd & 30th St,WB Thomas Rd & FS 30th St,33.480540,-112.017614,23.3,5.3,123.4
+1488,McDowell Rd & 19th Av,EB McDowell Rd & FS 19th Av,33.465767,-112.099225,18.6,6.4,119.3
+4108,44th St & Belleview St,SB 44th St & FS Belleview St,33.461695,-111.987261,7.9,15.0,118.4
+9059,51st Av & Dobbins Rd,NB 51st Av & FS Dobbins Rd,33.363496,-112.168986,3.9,30.0,116.7
+7823,7th Av & Alta Vista Rd,NB 7th Av & FS Alta Vista Rd,33.388836,-112.081837,7.5,15.0,112.5
+1118,Buckeye Rd & 17th Av,EB Buckeye Rd & FS 17th Av,33.436651,-112.095323,7.4,15.0,111.3
+2268,35th Av & Sunland Av,NB 35th Av & FS Sunland Av,33.396520,-112.133483,6.7,16.4,109.1
+5831,Roeser Rd & 27St St,WB Roeser Rd & FS 27St St,33.399747,-112.024471,7.2,15.0,108.4
+3210,35th Av & Wier Av,NB 35th Av & NS Wier Av,33.402598,-112.133485,6.6,16.4,108.2
+6353,Bethany Home Rd & 7th Av,WB Bethany Home Rd & FS 7th Av,33.523969,-112.083404,7.1,15.0,106.6
