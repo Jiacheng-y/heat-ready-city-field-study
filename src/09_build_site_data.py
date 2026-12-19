@@ -21,6 +21,7 @@ out = dict(
     hourly=[[num(r[str(h)]) for h in range(24)] for r in C("hourly_mean_2025.csv")],
     weather=J("weather_summary.json"), people=J("people_transit_summary.json"), geo=dict(type="FeatureCollection", features=feats),
     dip=[dict(city=r["uza_name"], v=num(r["summer_vs_spring_pct"])) for r in C("summer_dip_2025_top40.csv")], dipyears=J("summer_dip_by_year.json"),
+    insurance=[dict(y=int(r["year"]), days=int(r["10-day average above 102F"]), deaths=int(r["heat deaths"])) for r in C("insurance_trigger_backtest.csv")],
     reddit=J("reddit_code_summary.json"), frames=J("reddit_frames.json"),
     finance=dict(fixed_fares=fares, fixed_ops=ops - dar, recovery=100 * fares / (ops - dar), gap20=0.2 * (ops - dar) - fares, no_shelter=no, known_stops=known,
                  years_at_80=no / 80, low=no * 10000, high=no * 4126520 / 81))
