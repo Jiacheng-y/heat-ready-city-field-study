@@ -359,7 +359,7 @@ Added 19 December 2026. The 13 ideas above stay. Physical products suit this pro
 
 ## 19. Night-Charged Bench: store the cold of 5 am for 5 pm
 
-**Problem.** Air cannot be cooled outdoors, and air-conditioned stops are costly to run.
+**Problem.** Cooling outdoor air takes water for misting or a lot of power, and air-conditioned stops are costly to run.
 
 **Product.** A bench with an insulated tank that chills at night, when power demand is low. In late afternoon it cools the seat and backrest, so riders lose heat by touch.
 
