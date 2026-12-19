@@ -136,6 +136,8 @@ It would have paid in two of eleven years, and not in 2022 or 2025, when more th
 
 **It adds least in forecasting temperature.** One review found that [98% of the AI and heat papers it covered](https://axios.com/2026/10/14/ai-extreme-heat-weather-forecast-protection) dealt with prediction and only about 10% with response. That gap is where a new product has room. (We saw this figure in a search summary and have not read the review itself.)
 
+**Financial check, added later on 19 December 2026.** We modeled ideas 6, 7 and 8 in [insurance financials](insurance-financials.md). Idea 6 works best as an add-on to software, idea 7 needs a subsidy or a funder, and idea 8 does not pay back as first designed.
+
 ## 6. Exposure Cover: insurance that pays on human exposure
 
 **Problem.** A city can have a deadly summer and no payout, as the table shows. Money also tends to arrive after the danger.
