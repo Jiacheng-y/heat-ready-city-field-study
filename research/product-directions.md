@@ -95,3 +95,177 @@ Heat Minutes supplies the measurement. Leave Now gives it to riders. Cool Waits 
 ## Talk to people next
 
 Our evidence from residents comes from Reddit, which underrepresents the people most at risk. Before choosing, interview riders at stops in Maryvale and downtown in the late afternoon, in English and Spanish, along with bus operators and city transit planners.
+
+# More ideas: insurance and AI
+
+Added 19 December 2026. The five ideas above are unchanged. These eight take bigger risks.
+
+| Idea | Type | Who pays | What is new | Speed to a first test |
+|---|---|---|---|---|
+| 6. Exposure Cover | Insurance | Cities, agencies, insurers | Pays on how long people are in the heat, not on airport temperature | Weeks to back-test; a year or more to sell |
+| 7. Cool Day Pay | Insurance | Employers, gig platforms, funders | Replaces part of a day's pay when a shift or route is dangerous | One summer, with a licensed insurer |
+| 8. Shade Dividend | Insurance | Health plans, injury insurers | Insurers fund cooling and share the savings | Long |
+| 9. Heat Dispatcher | AI | Transit agencies | Buses are held and sent to cut waiting in the heat | Weeks in simulation |
+| 10. Shade Twin | AI | Cities, agencies, mapping firms | Knows the shade at each stop for each hour | Weeks |
+| 11. Heat Line | AI | Agencies, health plans | A phone line that also calls you first | One summer |
+| 12. Cool Hours | AI | Clinics, courts, benefit offices | Moves the appointment instead of cooling the trip | One summer |
+| 13. Heat Rehearsal | AI | Emergency managers, utilities | Practices the disaster on a simulated city | Months |
+
+## Is there a product in insurance?
+
+**Yes. The opening is the trigger.** Parametric insurance pays a fixed sum when a measurement crosses a line, with no claim to file. For heat, that measurement is usually air temperature at one station.
+
+It has already reached Arizona. The Insurer reported in September 2026 that Swiss Re covers [an Arizona city it did not name](https://www.theinsurer.com/parametric-insurer/reinsurancemonth/insurance-industry-can-play-a-role-in-extreme-heat-adaptation-and-risk-transfer-2026-09-07/), paying when the 10-day average at the city's airport passes 102°F.
+
+We ran that same rule on Phoenix's airport record for 2015 to 2025:
+
+| Year | Days above the trigger | Heat deaths in Maricopa County |
+|---|---|---|
+| 2020 | 0 | 323 |
+| 2021 | 0 | 339 |
+| 2022 | 0 | 425 |
+| 2023 | 19 | 645 |
+| 2024 | 7 | 608 |
+| 2025 | 0 | 430 |
+
+It would have paid in two of eleven years, and not in 2022 or 2025, when more than 400 people died each year. Rare payouts keep premiums low, so this is not a flaw in that policy. It does show that airport temperature misses much of the harm. The test uses Phoenix's weather with another city's reported rule, and deaths depend on housing, drugs and emergency response as well as heat. The code is in [`src/08b_insurance_trigger_test.py`](../src/08b_insurance_trigger_test.py).
+
+## Can AI be a multiplier?
+
+**Yes, in four places:** seeing shade, deciding where buses go, talking with riders, and moving appointments. In each, AI makes the buses, shelters and staff a city already has go further.
+
+**It adds least in forecasting temperature.** One review found that [98% of the AI and heat papers it covered](https://axios.com/2026/10/14/ai-extreme-heat-weather-forecast-protection) dealt with prediction and only about 10% with response. That gap is where a new product has room. (We saw this figure in a search summary and have not read the review itself.)
+
+## 6. Exposure Cover: insurance that pays on human exposure
+
+**Problem.** A city can have a deadly summer and no payout, as the table shows. Money also tends to arrive after the danger.
+
+**Product.** A daily index of how many minutes people spend walking and waiting in dangerous heat, built from Heat Minutes. A licensed insurer writes the policy and we supply the index. A payout goes straight to pre-agreed action that day, such as extra buses, ride credits or longer cooling center hours.
+
+**What is new.** If buses break down on a 108°F day, exposure rises and the index moves, while the airport reading does not.
+
+**Business model.** Insurers pay a fee to license the index, plus a share of premium. Cities and agencies pay a yearly monitoring fee. We do not hold the insurance risk.
+
+**Riskiest assumption.** Insurers will price an index with little history, and one the policyholder can partly influence by running worse service. The index needs an independent auditor and rules that remove that incentive.
+
+**First test.** Rebuild the index for past summers from weather, schedules and ridership. Check whether it tracks heat-related medical calls better than airport temperature. If it does not, stop.
+
+**Watch for.** Rules are still forming: [New York now authorizes parametric insurance by law](https://www.willkie.com/publications/2026/11/parametric-insurance-recent-updates-to-the-regulatory-landscape), and we found no matching Arizona rule. [Everbridge](https://www.everbridge.com/newsroom/article/everbridge-launches-everbridge-insurance-services-llc-to-help-organizations-respond-faster-to-extreme-weather-and-emerging-operational-disruptions/) already sells temperature-based cover to organizations.
+
+## 7. Cool Day Pay: get paid not to make a dangerous trip
+
+**Problem.** Hourly, gig and street workers lose money when they stay home, so they go out.
+
+**Product.** When a worker's own shift and route pass a safety limit, part of the day's pay arrives on their phone automatically. Workers can see the day before whether cover is likely.
+
+**What is new.** Similar cover exists in India, where [one scheme's 2023 trigger was set too high, so members got nothing despite severe heat](https://www.npr.org/sections/goats-and-soda/2025/07/16/g-s1-76948/hot-temperatures-insurance-gig-workers-india). After changes, it paid [about $94,000 to 18,000 members in summer 2026](https://reasonstobecheerful.world/heat-insurance-india-workers). Ours would set the limit per route and shift, and include the trip to work.
+
+**Business model.** Employers, gig platforms, cities or foundations pay the premium as a group. We earn a service fee per worker. Workers should not pay.
+
+**Why an employer might.** Across 11 million California injury claims, [risk was 10% to 15% higher on days above 100°F](https://newsroom.ucla.edu/releases/high-temperatures-worker-injury-risk).
+
+**Riskiest assumption.** In Phoenix, heat is so common that payouts could be too frequent to insure. Cover may need to be limited to the worst 5 to 10 days. Being paid may also not change behavior: in India, some members keep working after a payout.
+
+**First test.** Price it on paper: use past weather to count payout days at several limits, then ask one insurer and five employers for a reaction.
+
+## 8. Shade Dividend: let insurers pay for prevention
+
+**Problem.** The city pays for shade, while health plans and injury insurers keep much of the savings.
+
+**Product.** A contract in which insurers fund shade, frequency or cooling on chosen corridors. We measure the drop in heat minutes, and an independent evaluator measures the drop in claims. Savings repay the insurers, and any extra funds the next corridor.
+
+**What is new.** We found no insurer funding shade this way. Health plans do already act on heat: [Aetna contacts at-risk members when dangerous heat is forecast](https://www.cvshealth.com/news/sustainability/cvs-health-study-shows-weather-based-outreach-can-help-reach-vulnerable-patients.html), and Cigna has covered [rides to cooling centers](https://newsroom.cigna.com/2022-07-29-As-Temperatures-Rise,-Cigna-Offers-Medicare-Advantage-Customers-Rides-To-Cooling-Centers-at-No-Extra-Cost).
+
+**Business model.** A fee for measurement, plus a success fee when savings are confirmed.
+
+**Riskiest assumption.** Savings can be traced to one corridor and one insurer. Members change plans, and other insurers benefit for free.
+
+**First test.** Ask two Arizona health plans which heat-related costs they can already see by ZIP code.
+
+## 9. Heat Dispatcher: run buses to cut waiting in the heat
+
+**Problem.** A late bus costs more at an unshaded stop at 5 pm than at a shaded one at 8 am. Dispatch treats them the same.
+
+**Product.** Software that advises dispatchers in real time: hold this bus two minutes, send the spare there, protect this transfer. It aims to cut total heat minutes rather than average lateness, and learns from each day's results.
+
+**How AI multiplies.** The same buses and drivers produce less exposure. Nothing has to be built in the street.
+
+**What is new.** Researchers already use [AI to hold buses so they stay evenly spaced](https://arxiv.org/abs/2508.20784). Our one search found none that counts heat.
+
+**Business model.** Yearly software subscription per bus, with part of the fee tied to measured reduction.
+
+**Riskiest assumption.** Dispatchers and drivers have enough slack to follow the advice. Some riders on cooler routes may wait longer, so the trade must be visible and agreed.
+
+**First test.** Simulate one busy route with recorded bus positions. Drop the idea if heat minutes fall by less than about 10%.
+
+## 10. Shade Twin: know the shade at every stop, every hour
+
+**Problem.** Valley Metro's public stop file has a "Shade" field, and it is empty. A shelter roof can throw its shadow into the road at 5 pm.
+
+**Product.** AI reads street photos to find roofs, trees, walls and benches. Sun position then gives the shade where people actually stand, for each hour of the year. New photos from buses or city trucks flag a dead tree or a broken panel.
+
+**How AI multiplies.** A few hundred stops checked by hand can train a model that covers about 8,000.
+
+**What is new.** Researchers have mapped [shelters in 20 US cities from photos](https://usa.streetsblog.org/2024/03/07/how-tech-can-find-americas-missing-bus-shelters). We add the hour, the heat and the upkeep.
+
+**Business model.** Sell the data by city per year, and license it to route planners, ad-shelter operators and insurers. It also feeds ideas 1, 6 and 9.
+
+**Riskiest assumption.** Photos are recent enough, and their license allows this use.
+
+**First test.** Photograph 100 Phoenix stops at 5 pm and compare them with the model's answer.
+
+## 11. Heat Line: a helper that calls you first
+
+**Problem.** Apps fail when a phone overheats, and they leave out people without a data plan or who do not read English.
+
+**Product.** Call or text one number in English or Spanish and ask when the bus is coming and where to cool down nearby. People who opt in get a call when their usual bus fails on a hot day. The line recognizes signs of heat illness and connects to a person or 911.
+
+**How AI multiplies.** One small team can speak with thousands of riders at once. Each call also becomes data: "the bus passed me" or "the AC is out" is logged by stop and hour.
+
+**What is new.** Transit agencies already use [AI phone agents for booking](https://www.metro-magazine.com/news/spare-introduces-ai-voice). This one knows the heat, calls out, and turns complaints into a live map.
+
+**Business model.** Agencies pay a yearly fee, and health plans pay per enrolled member.
+
+**Riskiest assumption.** It is safe in an emergency. It must never diagnose, and a human must always be reachable.
+
+**First test.** Run it with people answering and AI only drafting replies, on two routes for a month.
+
+## 12. Cool Hours: move the appointment, not the person
+
+**Problem.** In summer 2025 no 6 to 8 am reading reached 100°F, but 87% of 5 pm readings did. Clinics, courts and benefit offices still hand out afternoon slots to people who will walk and wait.
+
+**Product.** An AI scheduling assistant that offers cooler slots first to people who travel without a car, and arranges swaps when a dangerous day is coming. It checks the return trip too.
+
+**How AI multiplies.** It handles thousands of small negotiations that staff have no time for.
+
+**What is new.** It treats time as the cooling tool. No shade, bus or ride has to be added.
+
+**Business model.** Clinics pay per month or per missed visit avoided. Public offices buy a yearly license.
+
+**Riskiest assumption.** Enough early slots exist, and people can take them around work and childcare.
+
+**First test.** One clinic, one summer. Offer half of patients without cars the cooler slots and compare missed visits.
+
+## 13. Heat Rehearsal: practice the worst day before it comes
+
+**Problem.** Cities plan for hot days. They rarely practice a hot day with a blackout, broken buses and a closed cooling center at once.
+
+**Product.** A simulated Phoenix with AI-driven residents who differ in income, car access, health and work. Managers test a plan and see who is stranded, where and when.
+
+**How AI multiplies.** Teams can try hundreds of bad days and responses in an afternoon.
+
+**What is new.** Most tools map who is vulnerable. This shows what they would do next.
+
+**Business model.** Paid exercises first, then a yearly license for cities, utilities and hospitals. Insurers could use it to stress-test idea 6.
+
+**Riskiest assumption.** Simulated people behave like real ones. Until it reproduces a past summer, it is a training aid, not evidence.
+
+**First test.** Feed it summer 2023 conditions and see whether it places the harm in the right ZIP codes.
+
+## If we could pick one bold direction
+
+**Exposure Cover with Heat Dispatcher.** Heat Minutes measures the danger. Insurance pays out when it rises. The dispatcher spends that money on the buses that cut it most. Measurement, money and action run on one number, and we found nobody offering that loop.
+
+Heat Minutes is still the first thing to build, because both depend on it. The cheapest bold idea to try alone is **Cool Hours**: it needs no new infrastructure and one willing clinic.
+
+Our checks for competitors were short web searches, so do a proper review before claiming any of these is first.
