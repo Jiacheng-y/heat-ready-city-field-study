@@ -1,0 +1,4 @@
+rule,paid_days,payout,premium_65,premium_50
+every day at 110F+,35.0,3500.0,5384.6,7000.0
+every day at 115F+,7.2,718.2,1104.9,1436.4
+"115F+, capped at 5 days",3.9,390.9,601.4,781.8

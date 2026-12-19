@@ -1,0 +1,28 @@
+{
+ "injury_saving_per_worker_year_5day_cap": 20.662359119999998,
+ "plan_100k_members": {
+  "medicare_advantage": {
+   "heat_cost": 3421000.0,
+   "saving_at_5pct": 171050.0
+  },
+  "medicaid_adult": {
+   "heat_cost": 2577000.0,
+   "saving_at_5pct": 128850.0
+  },
+  "commercial_adult": {
+   "heat_cost": 1595000.0,
+   "saving_at_5pct": 79750.0
+  }
+ },
+ "shelters_100_stops": {
+  "cost_low": 1000000,
+  "cost_high": 5094469.135802469,
+  "payback_low": 5.846243788365975,
+  "payback_high": 29.78350854020736
+ },
+ "extra_service": {
+  "cost_per_mile": 6.13852976635514,
+  "miles": 162905.45750562803,
+  "pct_more_for_20_days": 13.89263831531641
+ }
+}
