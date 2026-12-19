@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Getting around an overheated Phoenix</title>
+<meta name="description" content="Preliminary research on heat, inequality and movement in Phoenix, using matched 2025 data.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site/style.css"></head><body>
+<nav aria-label="Sections"><div><a href="#heat">Heat</a><a href="#who">Who is exposed</a><a href="#move">Movement</a><a href="#voices">Residents</a><a href="#money">Money</a><a href="#why">Why Phoenix</a><a href="#next">What next</a><a href="#method">Methods</a></div></nav>
+<header><div class="in">
+<h1>Phoenix is hottest where people have the fewest ways to avoid it</h1>
+<p class="lead">This is preliminary research on one question: how can a heat-ready city help its people move? Weather, satellite, census, ridership and death records are all matched to 2025.</p>
+<div class="facts">
+<div><b>+5°F</b><span>hotter ground in the seven hottest areas than in the seven coolest, summer 2025</span></div>
+<div><b>2.5×</b><span>the share of households with no vehicle in those hottest areas</span></div>
+<div><b>430</b><span>heat-related deaths in Maricopa County in 2025; 74% happened outdoors</span></div>
+<div><b>−18%</b><span>summer drop in daily transit boardings, the largest of the 40 biggest US regions</span></div>
+</div></div></header><main>
+
+<section id="heat"><h2>The nights stopped cooling down</h2>
+<p>Summer nights at Sky Harbor have warmed about 1.5°F per decade since 1948. That is roughly twice the rate at Casa Grande National Monument, a small-town desert station about 40 miles away. In 2025 the two places had nearly the same daytime highs, but Phoenix nights were 9.4°F hotter.</p>
+<figure><figcaption><h3>Average summer night low, June to August (°F)</h3></figcaption><div id="c-temp"></div><p class="src">Source: <a href="https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily">NOAA GHCN-Daily</a>, stations USW00023183 and USC00021314, 73 summers with data at both. One airport sensor is not the whole city, and stations have been moved over the decades.</p></figure>
+<p>For someone on foot, the day is lopsided. In summer 2025 the 6 to 8 am readings never reached 100°F. At 5 pm, 87% of readings did, and at 8 pm 74% still did. The walk to work can be manageable when the walk home is not.</p>
+<figure><figcaption><h3>Average temperature by hour and month, Phoenix 2025 (°F)</h3></figcaption><div class="ramp"><span id="hl"></span><i></i><span id="hh"></span></div><div id="c-hour"></div><p class="src">Source: hourly airport observations (PHX) from the <a href="https://mesonet.agron.iastate.edu/request/download.phtml?network=AZ_ASOS">Iowa Environmental Mesonet</a>. Phoenix was at or above 100°F for 1,024 hours in 2025.</p></figure>
+<p>Phoenix had 37 days at 110°F or hotter in 2025, after 70 in 2024 and 55 in 2023. The 1990s averaged 14.</p></section>
+
+<section id="who"><h2>The hottest neighborhoods are poorer, less green and more often car-free</h2>
+<p>Satellite readings of the ground, taken where people live, run from 128°F in north Scottsdale to 136°F in east Maryvale at about 11 am. Areas with higher incomes are cooler: about 0.5°F for every extra $10,000 in median income.</p>
+<div class="map"><figure><figcaption><h3>Maricopa County's 35 census areas, 2025</h3><label class="sub" for="metric">Show </label><select id="metric"></select></figcaption><div class="ramp"><span id="ml"></span><i></i><span id="mh"></span></div><div id="c-map"></div><p class="src">Sources: <a href="https://www.usgs.gov/landsat-missions/landsat-collection-2-surface-temperature">USGS Landsat 8/9</a> (29 scenes, June to August 2025), <a href="https://lpdaac.usgs.gov/products/myd11a2v061/">NASA MODIS Aqua</a> (late May to early July 2025), <a href="https://www.census.gov/programs-surveys/acs/data/summary-file.html">Census ACS 2025 1-year</a>.</p></figure>
+<figure><figcaption><h3>Hottest seven areas against the coolest seven</h3></figcaption><div class="scroll"><table id="t-groups"></table></div><p class="src">Population-weighted averages; income is the median of the area medians. Surface temperature is not air temperature.</p></figure></div>
+<p>The link holds at night too. Areas with more car-free households are hotter at 1:30 am (rank correlation 0.67), the hours when bodies need to recover.</p>
+<figure><figcaption><h3>Heat-related deaths per 100,000 county residents, 2025</h3></figcaption><div id="c-death"></div><p class="src">Source: <a href="https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6510">Maricopa County 2025 Heat-Related Deaths Report</a>, Table L. Some groups are small: 8 deaths among Asian or Pacific Islander residents, 20 among American Indian residents.</p></figure>
+<div class="note"><p><strong>Alerts miss most of the danger.</strong> In 2025, 58% of heat-related deaths fell outside an excessive heat warning, and 47% came on days rated only "moderate" for heat risk. Nearly half of those who died (about 48%) were experiencing homelessness.</p></div>
+<p>Deaths fell from 645 in 2023 to 430 in 2025, but 2026 reversed that: the county had confirmed 594 by 15 December, with 109 cases still open (<a href="https://www.azfamily.com/2026/12/16/phoenix-saw-more-use-heat-resources-why-did-deaths-still-rise/">AZFamily</a>).</p></section>
+
+<section id="move"><h2>Transit loses more riders here in summer than in any other large region</h2>
+<p>Metro Phoenix logged 48.8 million boardings in 2025, 29% below 2019. July had the fewest of any month. Every city loses riders when school is out, so the fair test is whether Phoenix loses more. In 2025 it did, by a wide margin.</p>
+<div class="two"><figure><figcaption><h3>Boardings per day by month, metro Phoenix 2025</h3><p class="sub">Thousands</p></figcaption><div id="c-month"></div></figure>
+<figure><figcaption><h3>Summer change in daily boardings, 40 largest US regions</h3><p class="sub">June to August against March to May 2025</p></figcaption><div id="c-dip"></div></figure></div>
+<p class="src">Source: <a href="https://data.transportation.gov/d/8bui-9xvu">FTA National Transit Database, monthly time series</a>. The second chart leaves out dial-a-ride and vanpool. San Jose (+28%) is shown at the edge; its spring total was unusually low.</p>
+<div class="note"><p><strong>Heat is a suspect here, not a proven cause.</strong> Phoenix also had the largest dip in 2022 and 2024. But in 2023, with 55 days at 110°F or more, it ranked only 16th. Las Vegas is similarly hot and dipped 5% in 2025. University calendars, seasonal residents and tourism also matter. Testing this with stop-level daily data is the obvious next study.</p></div>
+<p>The people most exposed are few but have little choice. Only 1.1% of county workers commute by transit, yet 41% of them have no vehicle at home, against 3% of all workers. Their median earnings are $32,840, compared with $52,858 for people who drive alone. In all, 106,578 county households have no vehicle.</p></section>
+
+<section id="voices"><h2>Residents describe a trip problem, not only a temperature problem</h2>
+<p>We listed all <span id="nposts"></span> posts on r/phoenix from 19 December 2023 to 19 December 2026, then read a random sample of 300 posts and comments about heat or transit. Of those, 160 described getting around and were coded by theme.</p>
+<div class="two"><figure><figcaption><h3>What makes trips hard</h3><p class="sub">Share of on-topic comments mentioning each theme</p></figcaption><div class="key"><span><i style="background:var(--hot)"></i>Comments on heat and travel (97)</span><span><i style="background:var(--cool)"></i>Other transit comments (63)</span></div><div id="c-pain"></div></figure>
+<figure><figcaption><h3>How people adapt</h3><p class="sub">Share of the 97 comments on heat and travel</p></figcaption><div id="c-adapt"></div></figure></div>
+<p class="src">Source: r/phoenix via the <a href="https://github.com/ArthurHeitmann/arctic_shift">Arctic Shift</a> research archive. Lines show 95% intervals. Comments can carry several themes. Links and codes are in the <a href="data/processed/reddit_coded_sample.csv">coded sample</a>.</p>
+<h3>Four patterns from the comments, in our words</h3>
+<ul><li>The way home is the hard part. Cyclists say the morning ride is fine and the afternoon one is awful.</li>
+<li>Waiting costs more than riding. Two people asked for more frequent buses ahead of new stop features, because frequency cuts time in the sun.</li>
+<li>Bad arrival information becomes a heat problem. Riders report buses that run early, drive past, or show as "scheduled" when they are cancelled.</li>
+<li>Adapting costs money. People switch to ride-hail, an e-bike or a car. Those who cannot pay carry water, cover up and endure it.</li></ul></section>
+
+<section id="money"><h2>Shade is cheap next to what heat costs</h2>
+<p>The Nature Conservancy and AECOM estimate that unmitigated heat will cost metro Phoenix about $1.9 billion a year on average between 2020 and 2059, nearly half of it from lost labor productivity. The San Francisco Fed expects the average outdoor worker in Maricopa County to lose 41 working days a year by 2065, up from 13 historically.</p>
+<figure><figcaption><h3>Projected yearly cost of heat, metro Phoenix</h3><p class="sub">Millions of 2021 dollars, 2020 to 2059 average, lower-emissions scenario</p></figcaption><div id="c-cost"></div><p class="src">Sources: <a href="https://www.nature.org/content/dam/tnc/nature/en/documents/TNC_EcoHeatAssement_AZ_Report.pdf">TNC and AECOM, 2021, Table 4</a>; <a href="https://www.frbsf.org/research-and-insights/blog/community-development/2024/03/26/extreme-heats-impact-on-a-local-economy-phoenix-arizona/">Federal Reserve Bank of San Francisco, 2024</a>. These are model projections, not measured losses.</p></figure>
+<h3>Transit has money to build and a problem with fares</h3>
+<p>Phoenix's dedicated transit tax raised $367 million in fiscal 2025, above the original plan but down from $376 million the year before. Fares covered only 7.5% of the cost of running Phoenix's buses and trains. State law now sets a regional target that rises from 10% to 20%.</p>
+<figure><figcaption><h3>Share of operating cost covered by fares</h3></figcaption><div id="c-fare"></div><p class="src">Sources: our calculation from the <a href="https://www.phoenix.gov/content/dam/phoenix/publictransitsite/transportation-2050/2025_T2050_AnnualProgressReport_ENG.pdf">T2050 2025 report, p. 35</a> ($17.7M in fares, $235.1M in costs, Dial-a-Ride excluded); targets from <a href="https://www.azleg.gov/ars/28/06353.htm">A.R.S. § 28-6353</a>. The law measures the whole region, so this is an indication, not a compliance figure. Any shortfall must be covered from other local money.</p></figure>
+<h3>The case for focusing on movement</h3>
+<ul><li><strong>Lost summer riders.</strong> If Phoenix's 2025 summer dip had matched the median large region, it would have had about 1.7 million more boardings.</li>
+<li><strong>The gap is finite.</strong> 1,120 of 4,286 Phoenix bus stops with a record have no shelter. At the planned 80 a year, that takes 14 years.</li>
+<li><strong>The fix is small.</strong> Covering them all would cost roughly $11 million at a quoted $10,000 each, or up to $57 million at what the city's 2025 stop spending works out to per structure. Spread over 20 years, the higher figure is about 0.15% of heat's projected yearly cost.</li>
+<li><strong>So order matters.</strong> With 14 years of work ahead, choosing which stops and walks to fix first is where data earns its keep.</li></ul>
+<p class="src">Sources: <a href="https://services2.arcgis.com/2t1927381mhTgWNC/arcgis/rest/services/BusStopsWAmenities/FeatureServer/0">Valley Metro stop inventory</a> (October 2026 snapshot, not matched to 2025 data); T2050 report, p. 35; <a href="https://kjzz.org/content/758205/qaz-when-does-phoenix-decide-replace-bus-stops">KJZZ</a> for the unit price (undated). The higher figure divides $4.1M of bus stop spending by 81 new structures, so it includes other stop work. Shelters would offset only part of heat's cost.</p></section>
+
+<section id="why"><h2>Phoenix's own design makes the heat harder to escape</h2>
+<p>The desert sets the daytime high. The city's form decides how hot the ground gets, how little it cools at night, and how long people are outside.</p>
+<div class="why">
+<div><h3>It is paved for cars</h3><p>Roads give off 67% of the heat released by the metro's pavement and vehicles, parking 29%, and the vehicles themselves 4%. Asphalt releases 37% more heat than bare ground. <a href="https://doi.org/10.1080/23789689.2020.1773013">Hoehne et al., 2020</a></p></div>
+<div><h3>Cooling homes warms the street</h3><p>Waste heat from air conditioning raised night temperatures by more than 1°C (about 2°F) in some parts of the city during a modeled 2009 heat wave. <a href="https://news.asu.edu/20140514-ac-nighttime-temps">ASU, on Salamanca et al., 2014</a></p></div>
+<div><h3>Shade is scarce and uneven</h3><p>The median census tract has 11% tree canopy, and tracts range from 2% to 30%. The lowest cover is in neighborhoods such as Central City South. <a href="https://phoenix.gov/heatsite/Documents/ShadePhoenixPlan_Nov13CouncilDraft_topost_EN.pdf">Shade Phoenix Plan, 2024</a></p></div>
+<div><h3>It grew outward in the car era</h3><p>The county went from 331,770 people in 1950 to 4.69 million in 2025, and 74% of its homes were built in 1980 or later. Distances are long, and 67% of workers drive alone. <a href="https://www.census.gov/programs-surveys/acs/data/summary-file.html">ACS 2025</a>; 1950 census count via <a href="https://en.wikipedia.org/wiki/Maricopa_County,_Arizona">Wikipedia</a></p></div>
+<div><h3>Stops can add to the heat</h3><p>Shade at Phoenix bus stops cut how hot it feels by 19°C (34°F) on average, but standard shelters were not enough for comfort and some materials made stops hotter. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8807448">Dzyuban et al., 2021</a></p></div>
+<div><h3>Avoiding heat means driving</h3><p>Driving is the easiest personal escape, but it needs more asphalt and parking and leaves fewer riders to support frequent buses. This last step is our reading of the evidence, not a measured result.</p></div>
+</div></section>
+
+<section id="next"><h2>Where this points</h2>
+<p>The gap is not another temperature map. It is knowing, trip by trip, how long someone will be in the heat, and giving that number to the people who set schedules, place shelters and plan shifts.</p>
+<!--NEXT--></section>
+
+<section id="method"><h2>Methods and limits</h2>
+<ul><li><strong>Same year.</strong> Everything compared side by side uses 2025. History charts end in 2025. Bus shelters (2026), fiscal years and published studies are marked where they appear and are not combined with the 2025 data.</li>
+<li><strong>Areas are large.</strong> Single-year 2025 census data exists only for areas of 100,000 people or more, so we used 35 of them. Finer tract data pools five years, and the pool ending in 2025 is not out yet. Differences between blocks are hidden.</li>
+<li><strong>Area patterns are not personal ones.</strong> With 35 areas, the correlations show where problems overlap, not what causes them.</li>
+<li><strong>Night satellite data</strong> covers late May to early July 2025 only, because the archive we used stops there.</li>
+<li><strong>Reddit is not Phoenix.</strong> Its users skew younger and more online, and people without housing or fluent English are underrepresented. One coder, an AI assistant, read the first 400 or so characters of each sampled item. No second person has checked the codes.</li>
+<li><strong>Privacy.</strong> We stored no usernames, and raw posts are not published.</li></ul>
+<p>Code and processed data are in the <a href="https://github.com/Jiacheng-y/heat-ready-city-field-study">project repository</a>.</p></section>
+</main><footer>Preliminary research for the Heat Ready City project, December 2026.</footer>
+<div id="tip" role="status"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script><script src="site/charts.js"></script></body></html>
