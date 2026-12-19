@@ -28,6 +28,7 @@ Everything compared side by side is from **2025**.
 | Transit boardings | FTA National Transit Database, monthly time series |
 | Heat deaths | Maricopa County Public Health, 2025 Heat-Related Deaths Report |
 | Residents' accounts | r/phoenix, Dec 2023 to Dec 2026, via the Arctic Shift research archive |
+| Insurance trigger test | NOAA weather and county deaths, 2015 to 2025, in `data/processed/insurance_trigger_backtest.csv` |
 | Costs and transit finance | `data/processed/economics_and_transit_finance.csv` lists each figure with its source |
 
 ## Reproduce it

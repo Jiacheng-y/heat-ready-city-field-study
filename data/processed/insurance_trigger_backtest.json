@@ -1,0 +1,22 @@
+{
+ "10-day average above 102F": {
+  "years_triggered": 2,
+  "of": 11,
+  "spearman_with_deaths": 0.67
+ },
+ "High of 115F or more": {
+  "years_triggered": 11,
+  "of": 11,
+  "spearman_with_deaths": 0.5
+ },
+ "High of 110F or more": {
+  "years_triggered": 11,
+  "of": 11,
+  "spearman_with_deaths": 0.61
+ },
+ "Low of 90F or more": {
+  "years_triggered": 11,
+  "of": 11,
+  "spearman_with_deaths": 0.76
+ }
+}
