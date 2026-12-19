@@ -1,0 +1,354 @@
+{
+ "codebook": {
+  "P1": "Too hot to walk or ride",
+  "P2": "Waiting at unshaded stops",
+  "P3": "Late, early or skipped buses",
+  "P4": "Slow trips and coverage gaps",
+  "P5": "Feeling unsafe around other people",
+  "P6": "Dangerous traffic and crossings",
+  "P7": "AC or phone failing in the heat",
+  "P8": "Fare and payment problems",
+  "P9": "Low mood from being stuck inside",
+  "A1": "Shift trips to dawn or night",
+  "A2": "Water, sun clothing, umbrellas",
+  "A3": "Switch to car or ride-hail",
+  "A4": "Switch to an e-bike",
+  "A5": "Stop going out on foot or bike in summer",
+  "A6": "Seek out shade",
+  "A7": "Track the bus live to cut waiting",
+  "A8": "Acclimatise and push through",
+  "A9": "Use transit or shops to cool down",
+  "B1": "Transit as a lifeline without a car",
+  "D": "Calls for shade, trees or denser design"
+ },
+ "A": {
+  "on_topic": 97,
+  "counts": {
+   "P1": {
+    "n": 27,
+    "pct": 27.8,
+    "ci": [
+     19.9,
+     37.5
+    ]
+   },
+   "P2": {
+    "n": 10,
+    "pct": 10.3,
+    "ci": [
+     5.7,
+     17.9
+    ]
+   },
+   "P3": {
+    "n": 2,
+    "pct": 2.1,
+    "ci": [
+     0.6,
+     7.2
+    ]
+   },
+   "P4": {
+    "n": 17,
+    "pct": 17.5,
+    "ci": [
+     11.2,
+     26.3
+    ]
+   },
+   "P5": {
+    "n": 5,
+    "pct": 5.2,
+    "ci": [
+     2.2,
+     11.5
+    ]
+   },
+   "P6": {
+    "n": 6,
+    "pct": 6.2,
+    "ci": [
+     2.9,
+     12.8
+    ]
+   },
+   "P7": {
+    "n": 4,
+    "pct": 4.1,
+    "ci": [
+     1.6,
+     10.1
+    ]
+   },
+   "P8": {
+    "n": 3,
+    "pct": 3.1,
+    "ci": [
+     1.1,
+     8.7
+    ]
+   },
+   "P9": {
+    "n": 5,
+    "pct": 5.2,
+    "ci": [
+     2.2,
+     11.5
+    ]
+   },
+   "A1": {
+    "n": 6,
+    "pct": 6.2,
+    "ci": [
+     2.9,
+     12.8
+    ]
+   },
+   "A2": {
+    "n": 13,
+    "pct": 13.4,
+    "ci": [
+     8.0,
+     21.6
+    ]
+   },
+   "A3": {
+    "n": 13,
+    "pct": 13.4,
+    "ci": [
+     8.0,
+     21.6
+    ]
+   },
+   "A4": {
+    "n": 5,
+    "pct": 5.2,
+    "ci": [
+     2.2,
+     11.5
+    ]
+   },
+   "A5": {
+    "n": 6,
+    "pct": 6.2,
+    "ci": [
+     2.9,
+     12.8
+    ]
+   },
+   "A6": {
+    "n": 1,
+    "pct": 1.0,
+    "ci": [
+     0.2,
+     5.6
+    ]
+   },
+   "A7": {
+    "n": 0,
+    "pct": 0.0,
+    "ci": [
+     0.0,
+     3.8
+    ]
+   },
+   "A8": {
+    "n": 8,
+    "pct": 8.2,
+    "ci": [
+     4.2,
+     15.4
+    ]
+   },
+   "A9": {
+    "n": 2,
+    "pct": 2.1,
+    "ci": [
+     0.6,
+     7.2
+    ]
+   },
+   "B1": {
+    "n": 1,
+    "pct": 1.0,
+    "ci": [
+     0.2,
+     5.6
+    ]
+   },
+   "D": {
+    "n": 10,
+    "pct": 10.3,
+    "ci": [
+     5.7,
+     17.9
+    ]
+   }
+  }
+ },
+ "B": {
+  "on_topic": 63,
+  "counts": {
+   "P1": {
+    "n": 1,
+    "pct": 1.6,
+    "ci": [
+     0.3,
+     8.5
+    ]
+   },
+   "P2": {
+    "n": 0,
+    "pct": 0.0,
+    "ci": [
+     0.0,
+     5.7
+    ]
+   },
+   "P3": {
+    "n": 12,
+    "pct": 19.0,
+    "ci": [
+     11.2,
+     30.4
+    ]
+   },
+   "P4": {
+    "n": 12,
+    "pct": 19.0,
+    "ci": [
+     11.2,
+     30.4
+    ]
+   },
+   "P5": {
+    "n": 11,
+    "pct": 17.5,
+    "ci": [
+     10.0,
+     28.6
+    ]
+   },
+   "P6": {
+    "n": 1,
+    "pct": 1.6,
+    "ci": [
+     0.3,
+     8.5
+    ]
+   },
+   "P7": {
+    "n": 0,
+    "pct": 0.0,
+    "ci": [
+     0.0,
+     5.7
+    ]
+   },
+   "P8": {
+    "n": 5,
+    "pct": 7.9,
+    "ci": [
+     3.4,
+     17.3
+    ]
+   },
+   "P9": {
+    "n": 0,
+    "pct": 0.0,
+    "ci": [
+     0.0,
+     5.7
+    ]
+   },
+   "A1": {
+    "n": 0,
+    "pct": 0.0,
+    "ci": [
+     0.0,
+     5.7
+    ]
+   },
+   "A2": {
+    "n": 0,
+    "pct": 0.0,
+    "ci": [
+     0.0,
+     5.7
+    ]
+   },
+   "A3": {
+    "n": 1,
+    "pct": 1.6,
+    "ci": [
+     0.3,
+     8.5
+    ]
+   },
+   "A4": {
+    "n": 0,
+    "pct": 0.0,
+    "ci": [
+     0.0,
+     5.7
+    ]
+   },
+   "A5": {
+    "n": 0,
+    "pct": 0.0,
+    "ci": [
+     0.0,
+     5.7
+    ]
+   },
+   "A6": {
+    "n": 0,
+    "pct": 0.0,
+    "ci": [
+     0.0,
+     5.7
+    ]
+   },
+   "A7": {
+    "n": 5,
+    "pct": 7.9,
+    "ci": [
+     3.4,
+     17.3
+    ]
+   },
+   "A8": {
+    "n": 0,
+    "pct": 0.0,
+    "ci": [
+     0.0,
+     5.7
+    ]
+   },
+   "A9": {
+    "n": 2,
+    "pct": 3.2,
+    "ci": [
+     0.9,
+     10.9
+    ]
+   },
+   "B1": {
+    "n": 3,
+    "pct": 4.8,
+    "ci": [
+     1.6,
+     13.1
+    ]
+   },
+   "D": {
+    "n": 0,
+    "pct": 0.0,
+    "ci": [
+     0.0,
+     5.7
+    ]
+   }
+  }
+ }
+}

@@ -78,7 +78,10 @@ def select():
 def scrape_comments():
     done_file = RAW / "comments.jsonl"
     done = {json.loads(l)["post"] for l in done_file.open()} if done_file.exists() else set()
-    todo = [p for p in select() if p["num_comments"] >= MIN_COMMENTS and p["id"] not in done]
+    # Comments are fetched only where the post is about getting around (transit, or heat + movement);
+    # heat-only posts (AC repair, pets, monsoon photos) are off the research question.
+    todo = [p for p in select() if p["num_comments"] >= MIN_COMMENTS and p["id"] not in done
+            and (p["transit"] or (p["heat"] and p["move"]))]
     print(len(todo), "threads to fetch", flush=True)
     def one(p):
         c = get("comments/search", link_id=p["id"], limit=100, fields="id,body,created_utc,score")
