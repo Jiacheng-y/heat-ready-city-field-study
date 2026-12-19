@@ -20,7 +20,7 @@ They are free, they join on location and time, and together they can estimate ho
 | [Stop-level bus ridership](https://services2.arcgis.com/2t1927381mhTgWNC/arcgis/rest/services/BusStopQuarterlyRidership/FeatureServer/0) | Trips | Average boardings per stop and quarter, fiscal 2021 to 2024. Checked | Turns waits into people | Ends in mid-2024. Request 2025 and daily counts |
 | [Bus stops with amenities](https://services2.arcgis.com/2t1927381mhTgWNC/arcgis/rest/services/BusStopsWAmenities/FeatureServer/0) | Heat on the trip | Shelter yes or no per stop, October 2026. Checked | 1,120 Phoenix stops are listed without a shelter | The "Shade" field is empty, and a shelter does not mean shade at 5 pm |
 | [National Weather Service forecast API](https://www.weather.gov/documentation/services-web-api) | Heat on the trip | Hourly, 2.5 km grid: temperature, wet bulb globe temperature, HeatRisk. Checked | Live heat for each place and hour | Too coarse to see one street's shade |
-| [Heat Relief Network sites](https://services1.arcgis.com/MdyCMZnX1raZ7TS3/arcgis/rest/services/HRN_Public_view/FeatureServer/0) | Relief | 122 sites with type and opening hours by day. Checked | Shows whether relief is open when the evening trip happens | Seasonal; the list changes each year |
+| [Heat Relief Network sites](https://services1.arcgis.com/MdyCMZnX1raZ7TS3/arcgis/rest/services/HRN_Public_view/FeatureServer/0) | Relief | 122 sites with type and opening hours by day. Checked | Shows whether relief is open when the evening trip happens | Seasonal; the list changes each year. It is missing at least the city's 24-hour center, so check it before relying on it |
 
 ## Add these next
 
