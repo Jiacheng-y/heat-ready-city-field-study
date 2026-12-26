@@ -4,11 +4,12 @@
 <meta name="description" content="Preliminary research on heat, inequality and movement in Phoenix, using matched 2025 data.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<script>(function(){var h=location.hash.slice(1);if(/^(shortlist|s-ride|s-heat|s-swap|next|ideas-.*)$/.test(h))location.replace('ideas.html#'+(h==='next'?'all':h));})();</script>
 <link rel="stylesheet" href="site/style.css"></head><body>
-<nav aria-label="Sections"><div><a href="#heat">Heat</a><a href="#who">Who is exposed</a><a href="#move">Movement</a><a href="#voices">Residents</a><a href="#money">Money</a><a href="#why">Why Phoenix</a><a href="#shortlist"><strong>Shortlist</strong></a><a href="#next">All ideas</a><a href="#method">Methods</a></div></nav>
+<nav aria-label="Sections"><div><a href="#heat">Heat</a><a href="#who">Who is exposed</a><a href="#move">Movement</a><a href="#voices">Residents</a><a href="#night">Night</a><a href="#money">Money</a><a href="#why">Why Phoenix</a><a href="#data">Data</a><a href="#method">Methods</a><a class="pg" href="ideas.html">Product ideas →</a></div></nav>
 <header><div class="in">
 <h1>Phoenix is hottest where people have the fewest ways to avoid it</h1>
-<p class="lead">This is preliminary research on one question: how can a heat-ready city help its people move? Weather, satellite, census, ridership and death records are all matched to 2025. <a href="#shortlist">See our product shortlist</a>.</p>
+<p class="lead">This is preliminary research on one question: how can a heat-ready city help its people move? Weather, satellite, census, ridership and death records are all matched to 2025. <a href="ideas.html">Product ideas are on a separate page</a>.</p>
 <div class="facts">
 <div><b>+5°F</b><span>hotter ground in the seven hottest areas than in the seven coolest, summer 2025</span></div>
 <div><b>2.5×</b><span>the share of households with no vehicle in those hottest areas</span></div>
@@ -51,6 +52,17 @@
 <li>Bad arrival information becomes a heat problem. Riders report buses that run early, drive past, or show as "scheduled" when they are cancelled.</li>
 <li>Adapting costs money. People switch to ride-hail, an e-bike or a car. Those who cannot pay carry water, cover up and endure it.</li></ul></section>
 
+<section id="night"><h2>After dark, the heat stays and the help stops</h2>
+<p>Summer nights at Sky Harbor have warmed about 1.5°F per decade. In summer 2025, 79% of midnight readings were still at or above 90°F. Transit and listed cooling sites mostly shut down well before that heat breaks.</p>
+<div class="scroll"><table><tr><th>Hour</th><th class="n">Readings at 90°F or more</th><th class="n">Transit stop departures</th><th class="n">Listed cooling sites open</th></tr>
+<tr><td>5 pm</td><td class="n">98%</td><td class="n">23,751</td><td class="n">42 of 59</td></tr>
+<tr><td>8 pm</td><td class="n">96%</td><td class="n">16,539</td><td class="n">0 of 59</td></tr>
+<tr><td>Midnight</td><td class="n">79%</td><td class="n">1,001</td><td class="n">0 of 59</td></tr>
+<tr><td>2 am</td><td class="n">65%</td><td class="n">15</td><td class="n">0 of 59</td></tr>
+<tr><td>5 am</td><td class="n">35%</td><td class="n">14,852</td><td class="n">2 of 59</td></tr></table></div>
+<p class="src">Heat is June to August 2025. Transit (one November weekday) and cooling sites are 2026 snapshots, shown for context. The <a href="https://services1.arcgis.com/MdyCMZnX1raZ7TS3/arcgis/rest/services/HRN_Public_view/FeatureServer/0">regional list</a> leaves out at least the city's 24-hour center, so some overnight help exists.</p>
+<p>Indoors, the danger is often a broken air conditioner. In 2025, 94% of people who died of heat indoors had a unit, and 72% of those units were not working (<a href="https://www.maricopa.gov/ArchiveCenter/ViewFile/Item/6510">Maricopa County</a>). City officials found that about a third of heat-related 911 calls came when most relief sites were closed (<a href="https://www.kunc.org/2024-05-21/phoenix-is-making-changes-to-cooling-centers-to-protect-more-people-from-heat">KUNC, 2024</a>).</p></section>
+
 <section id="money"><h2>Shade is cheap next to what heat costs</h2>
 <p>The Nature Conservancy and AECOM estimate that unmitigated heat will cost metro Phoenix about $1.9 billion a year on average between 2020 and 2059, nearly half of it from lost labor productivity. The San Francisco Fed expects the average outdoor worker in Maricopa County to lose 41 working days a year by 2065, up from 13 historically.</p>
 <figure><figcaption><h3>Projected yearly cost of heat, metro Phoenix</h3><p class="sub">Millions of 2021 dollars, 2020 to 2059 average, lower-emissions scenario</p></figcaption><div id="c-cost"></div><p class="src">Sources: <a href="https://www.nature.org/content/dam/tnc/nature/en/documents/TNC_EcoHeatAssement_AZ_Report.pdf">TNC and AECOM, 2021, Table 4</a>; <a href="https://www.frbsf.org/research-and-insights/blog/community-development/2024/03/26/extreme-heats-impact-on-a-local-economy-phoenix-arizona/">Federal Reserve Bank of San Francisco, 2024</a>. These are model projections, not measured losses.</p></figure>
@@ -75,16 +87,7 @@
 <div><h3>Avoiding heat means driving</h3><p>Driving is the easiest personal escape, but it needs more asphalt and parking and leaves fewer riders to support frequent buses. This last step is our reading of the evidence, not a measured result.</p></div>
 </div></section>
 
-<section id="shortlist"><h2>Our shortlist: three ways to cut time in dangerous heat</h2>
-<p>All three use the same measure: the minutes someone spends walking or waiting in dangerous heat. One measures those minutes, one helps people avoid them, and one reduces the harm from the rest.</p>
-<article class="pick" id="s-ride"><h3>Ride Trigger with phone alerts</h3><p class="plead">When a planned walk becomes dangerous, a phone alert points to the closest transit that keeps someone out of the heat. If none does, it pays for a short ride.</p><div class="cols"><div><h4>Business model</h4><ul><li>City heat programs pay a season fee, as do health plans for high-risk members</li><li>About $43 per enrolled person each summer in our base case, rides included</li><li>Too costly for average health plan members, so it must focus on people at high risk</li></ul></div><div><h4>Data it needs</h4><ul><li>Valley Metro schedule and live buses: open and tested</li><li>Hourly heat forecasts: open and tested</li><li>Saved trips, with consent</li><li>Still needed: shade by hour and a ride-booking contract</li></ul></div><div><h4>Tech specs</h4><ul><li>Text messages in English and Spanish first, app alerts later</li><li>Trip planner that counts heat for the trip there and back</li><li>Alerts go out before the trip, since iPhones are rated only to 95°F</li><li>Trip details deleted after 30 days</li></ul></div></div><p class="ptest"><strong>First test:</strong> 50 people on two frequent routes for four weeks. About 61% of county residents live within half a mile of a stop at 5 pm, but only 29% are that close to a route running every 15 minutes.</p><p><a class="more" href="https://github.com/Jiacheng-y/heat-ready-city-field-study/blob/main/research/shortlist/ride-trigger.md">Read the full concept</a></p></article>
-<article class="pick" id="s-heat"><h3>Heat Minutes with Wait Button</h3><p class="plead">A solar post signals the driver that someone is waiting, so riders can stand in the shade. It also records waits and heat, which tells the agency what to fix first.</p><div class="cols"><div><h4>Business model</h4><ul><li>Agencies pay $60,000 to $140,000 a year for the software</li><li>Posts cost about $3,000 each, plus $25 a month</li><li>80 well-chosen posts cost about $360,000 over five years</li></ul></div><div><h4>Data it needs</h4><ul><li>Schedule, live buses and shelter list: open and tested</li><li>Boardings by stop: public only to mid-2024, so newer data must be requested</li><li>Real waits and passed riders: collected by the posts</li></ul></div><div><h4>Tech specs</h4><ul><li>Solar power, low-power cellular and a sunlight-readable screen</li><li>Heat sensor and people counting without camera images</li><li>Built to run at 125°F</li><li>The signal light needs city approval</li></ul></div></div><p class="ptest"><strong>First test:</strong> Visit 30 stops, then run posts at 10 for eight weeks. In our prototype ranking, 80 stops account for 57% of waiting at stops without a shelter (<a href="data/processed/wait_button_candidate_stops.csv">top 100 stops</a>).</p><p><a class="more" href="https://github.com/Jiacheng-y/heat-ready-city-field-study/blob/main/research/shortlist/heat-minutes-wait-button.md">Read the full concept</a></p></article>
-<article class="pick" id="s-swap"><h3>Cool Swap</h3><p class="plead">Borrow a chilled pack with a vest or neck wrap, swap it when it warms up, and return it at any station. It starts with outdoor workers, then moves to transit hubs.</p><div class="cols"><div><h4>Business model</h4><ul><li>Employers pay about $3 per worker per shift</li><li>Break-even is about $2.19 at a site of 100 workers</li><li>The margin is thin, so contracts need a minimum</li></ul></div><div><h4>Data it needs</h4><ul><li>Shift times and headcount from the employer</li><li>Hourly heat by site</li><li>Tags that track each pack's use, charge and cleaning</li></ul></div><div><h4>Tech specs</h4><ul><li>Packs that melt at about 58°F</li><li>About an hour of useful cooling per kilogram</li><li>Recharge in under 60 minutes</li><li>First version: a freezer, numbered packs and a spreadsheet</li></ul></div></div><p class="ptest"><strong>First test:</strong> 30 workers at one construction site for two weeks, with an occupational health adviser.</p><p><a class="more" href="https://github.com/Jiacheng-y/heat-ready-city-field-study/blob/main/research/shortlist/cool-swap.md">Read the full concept</a></p></article>
-<p class="src">Prices and costs are our starting assumptions, not quotes. The stop ranking mixes 2024 ridership with 2026 schedules and shelters, so it is a prototype and separate from the 2025 findings above. The model is in <a href="https://github.com/Jiacheng-y/heat-ready-city-field-study/blob/main/src/12_shortlist_models.py">the repository</a>.</p></section>
-
-<section id="next"><h2>All 25 ideas and the data behind them</h2>
-<p>The gap is not another temperature map. It is knowing, trip by trip, how long someone will be in the heat, and giving that number to the people who set schedules, place shelters and plan shifts.</p>
-<h3>Data that can answer it</h3>
+<section id="data"><h2>Data available to build on</h2>
 <p>Six free datasets can be joined to estimate how long riders wait in dangerous heat at each stop.</p>
 <div class="scroll"><table><tr><th>Dataset</th><th>What it adds</th><th>Main gap</th></tr>
 <tr><td><a href="https://www.phoenixopendata.com/dataset/valley-metro-bus-schedule">Valley Metro schedule</a></td><td>Expected wait at each stop and hour</td><td>Current schedule only</td></tr>
@@ -94,56 +97,11 @@
 <tr><td><a href="https://www.weather.gov/documentation/services-web-api">National Weather Service API</a></td><td>Hourly heat forecasts, including HeatRisk</td><td>Too coarse for one street</td></tr>
 <tr><td><a href="https://services1.arcgis.com/MdyCMZnX1raZ7TS3/arcgis/rest/services/HRN_Public_view/FeatureServer/0">Heat Relief Network</a></td><td>Cooling sites and opening hours</td><td>Changes every season</td></tr></table></div>
 <p class="src">The <a href="https://github.com/Jiacheng-y/heat-ready-city-field-study/blob/main/research/datasets.md">full shortlist</a> adds eight more and four to request.</p>
-<h3>Product directions: the first five</h3>
-<div class="scroll"><table><tr><th>Idea</th><th>What it does</th><th>Who pays</th></tr>
-<tr><td><strong>Heat Minutes</strong><br><a class="star" href="#shortlist">★ Shortlisted</a></td><td>Ranks stops and schedule changes by the rider time in dangerous heat they would save</td><td>Transit agencies, by subscription</td></tr>
-<tr><td><strong>Leave Now</strong></td><td>Texts riders when to leave an air-conditioned place for a bus that is really coming</td><td>Agencies, universities and employers, per rider</td></tr>
-<tr><td><strong>Cool Waits</strong></td><td>Turns businesses near stops into waiting rooms with live arrivals</td><td>Businesses and sponsors</td></tr>
-<tr><td><strong>Ride Trigger</strong><br><a class="star" href="#shortlist">★ Shortlisted</a></td><td>Switches on ride credits when a person's walk becomes dangerous</td><td>Cities, health plans and funders</td></tr>
-<tr><td><strong>Commute-Aware Shifts</strong></td><td>Plans work hours around the heat of the commute as well as the job</td><td>Employers, per worker</td></tr></table></div>
-<p class="src">Arizona State University already offers an open-source shady route finder, <a href="https://news.asu.edu/20260610-environment-and-sustainability-new-cool-routes-app-maps-shadiest-routes-your-walk">Cool Routes</a>, so we do not suggest building another. Business models, risks and first tests are in <a href="https://github.com/Jiacheng-y/heat-ready-city-field-study/blob/main/research/product-directions.md">product directions</a>.</p>
-<h3>Eight bolder ideas with insurance and AI</h3>
-<p>Heat insurance already exists, and usually pays when the temperature at one station passes a line. Swiss Re reportedly covers an Arizona city when its 10-day average passes 102°F. On Phoenix's own record, that rule would have paid in only two of the last eleven years.</p>
-<figure><figcaption><h3>Heat deaths each year, and when that trigger would have paid</h3></figcaption><div class="key"><span><i style="background:var(--hot)"></i>Would have paid</span><span><i style="background:var(--mute)"></i>No payout</span></div><div id="c-ins"></div><p class="src">Sources: trigger as reported by <a href="https://www.theinsurer.com/parametric-insurer/reinsurancemonth/insurance-industry-can-play-a-role-in-extreme-heat-adaptation-and-risk-transfer-2026-09-07/">The Insurer, September 2026</a>, for a city it did not name; NOAA weather at Sky Harbor; Maricopa County deaths. Deaths depend on far more than weather, and rare payouts keep premiums low. The point is only that airport temperature misses much of the harm.</p></figure>
-<div class="scroll"><table><tr><th>Idea</th><th>What it does</th><th>Who pays</th></tr>
-<tr><td><strong>Exposure Cover</strong></td><td>Insurance that pays on how long people are in dangerous heat, and funds extra buses and rides that day</td><td>Cities, agencies and insurers</td></tr>
-<tr><td><strong>Cool Day Pay</strong></td><td>Replaces part of a day's pay when a worker's shift or route is dangerous</td><td>Employers, gig platforms and funders</td></tr>
-<tr><td><strong>Shade Dividend</strong></td><td>Insurers fund cooling and share the savings in claims</td><td>Health plans and injury insurers</td></tr>
-<tr><td><strong>Heat Dispatcher</strong> (AI)</td><td>Advises which buses to hold or send to cut waiting in the heat</td><td>Transit agencies</td></tr>
-<tr><td><strong>Shade Twin</strong> (AI)</td><td>Reads street photos to know the shade at every stop, hour by hour</td><td>Cities, agencies and mapping firms</td></tr>
-<tr><td><strong>Heat Line</strong> (AI)</td><td>A phone line in English and Spanish that calls riders when their bus fails on a hot day</td><td>Agencies and health plans</td></tr>
-<tr><td><strong>Cool Hours</strong> (AI)</td><td>Moves appointments to cooler hours for people without cars</td><td>Clinics, courts and benefit offices</td></tr>
-<tr><td><strong>Heat Rehearsal</strong> (AI)</td><td>Tests heat emergencies on a simulated city before summer</td><td>Emergency managers and utilities</td></tr></table></div>
-<p><strong>Would insurers pay?</strong> They gain when a city or employer pays the premium, so Exposure Cover can work for rare extreme summers. They have little reason to fund shade themselves, because the savings are small and shared with rivals. See the <a href="https://github.com/Jiacheng-y/heat-ready-city-field-study/blob/main/research/insurance-financials.md">insurance financials</a>.</p>
-<p class="src">Business models, risks and first tests for each are in <a href="https://github.com/Jiacheng-y/heat-ready-city-field-study/blob/main/research/product-directions.md#more-ideas-insurance-and-ai">product directions</a>.</p>
-<h3>Six hardware ideas</h3>
-<p>An app cannot shade anyone, and phones fail in the sun. These put something useful at the stop.</p>
-<div class="scroll"><table><tr><th>Idea</th><th>What it does</th><th>Who pays</th></tr>
-<tr><td><strong>Wait Button</strong><br><a class="star" href="#shortlist">★ Shortlisted</a></td><td>A solar post that signals the driver, so riders can wait in nearby shade without being passed</td><td>Transit agencies</td></tr>
-<tr><td><strong>Body-Heat Meter</strong></td><td>Measures the heat a waiting person feels and counts how many are waiting</td><td>Cities and insurers</td></tr>
-<tr><td><strong>Afternoon Panel</strong></td><td>A bolt-on side panel that blocks the low evening sun at existing shelters</td><td>Cities and shelter owners</td></tr>
-<tr><td><strong>Cool Swap</strong><br><a class="star" href="#shortlist">★ Shortlisted</a></td><td>Lends cooling packs at one station and takes them back at another</td><td>Employers and sponsors</td></tr>
-<tr><td><strong>Roaming Shade</strong></td><td>Towable shade that moves each week to the stops with the most exposure</td><td>Cities and event hosts</td></tr>
-<tr><td><strong>Night-Charged Bench</strong></td><td>Stores cold overnight and cools the seat in late afternoon</td><td>Cities and research funders</td></tr></table></div>
-<p class="src">What already exists, risks and first tests are in <a href="https://github.com/Jiacheng-y/heat-ready-city-field-study/blob/main/research/product-directions.md#hardware-ideas">product directions</a>.</p>
-<h3>Six ideas for hot nights</h3>
-<p>The heat stays after dark, but buses and cooling sites mostly stop. In summer 2025, 79% of midnight readings were at or above 90°F.</p>
-<div class="scroll"><table><tr><th>Hour</th><th class="n">Readings at 90°F or more</th><th class="n">Transit stop departures</th><th class="n">Listed cooling sites open</th></tr>
-<tr><td>5 pm</td><td class="n">98%</td><td class="n">23,751</td><td class="n">42 of 59</td></tr>
-<tr><td>8 pm</td><td class="n">96%</td><td class="n">16,539</td><td class="n">0 of 59</td></tr>
-<tr><td>Midnight</td><td class="n">79%</td><td class="n">1,001</td><td class="n">0 of 59</td></tr>
-<tr><td>2 am</td><td class="n">65%</td><td class="n">15</td><td class="n">0 of 59</td></tr>
-<tr><td>5 am</td><td class="n">35%</td><td class="n">14,852</td><td class="n">2 of 59</td></tr></table></div>
-<p class="src">Heat is June to August 2025. Transit (one November weekday) and cooling sites are 2026 snapshots, shown for context. The <a href="https://services1.arcgis.com/MdyCMZnX1raZ7TS3/arcgis/rest/services/HRN_Public_view/FeatureServer/0">regional list</a> leaves out at least the city's 24-hour center, so some overnight help exists.</p>
-<div class="scroll"><table><tr><th>Idea</th><th>What it does</th><th>Who pays</th></tr>
-<tr><td><strong>AC Guardian</strong></td><td>Spots a failing air conditioner before bedtime and sends a repair, a loaner or a ride</td><td>Health plans, utilities and landlords</td></tr>
-<tr><td><strong>Night Fleet</strong></td><td>Turns a few parked buses into cool rooms that travel overnight</td><td>Cities and transit agencies</td></tr>
-<tr><td><strong>Cool Room Tonight</strong></td><td>Books unsold hotel rooms for people whose cooling fails</td><td>Cities, health plans and insurance</td></tr>
-<tr><td><strong>Sleep Cool Kit</strong></td><td>Cools the bed instead of the home, with a warning when it is time to leave</td><td>Health plans and aid groups</td></tr>
-<tr><td><strong>After-Dark Routes</strong></td><td>Shows when a route has cooled, and lights it as people walk</td><td>Cities and employers</td></tr>
-<tr><td><strong>Heat Harvester</strong></td><td>Sends AC waste heat into hot water instead of the street</td><td>Utilities and building owners</td></tr></table></div>
-<p class="src">Evidence, risks and first tests are in <a href="https://github.com/Jiacheng-y/heat-ready-city-field-study/blob/main/research/product-directions.md#ideas-for-hot-nights">product directions</a>.</p>
-</section>
+<p class="src">Valley Metro's live feed was working when we tested it on 19 December 2026, with 393 buses reporting. It has no crowding data.</p></section>
+
+<section id="points"><h2>What the findings point to</h2>
+<p>The gap is not another temperature map. It is knowing, trip by trip, how long someone will be in the heat, and giving that number to the people who set schedules, place shelters and plan shifts.</p>
+<p class="next-link"><a href="ideas.html">See the product ideas and our shortlist →</a></p></section>
 
 <section id="method"><h2>Methods and limits</h2>
 <ul><li><strong>Same year.</strong> Everything compared side by side uses 2025. History charts end in 2025. Bus shelters (2026), fiscal years and published studies are marked where they appear and are not combined with the 2025 data.</li>
@@ -153,6 +111,6 @@
 <li><strong>Reddit is not Phoenix.</strong> Its users skew younger and more online, and people without housing or fluent English are underrepresented. One coder, an AI assistant, read the first 400 or so characters of each sampled item. No second person has checked the codes.</li>
 <li><strong>Privacy.</strong> We stored no usernames, and raw posts are not published.</li></ul>
 <p>Code and processed data are in the <a href="https://github.com/Jiacheng-y/heat-ready-city-field-study">project repository</a>.</p></section>
-</main><footer>Preliminary research for the Heat Ready City project, December 2026.</footer>
+</main><footer>Preliminary research for the Heat Ready City project, December 2026. <a href="ideas.html">Product ideas</a></footer>
 <div id="tip" role="status"></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script><script src="site/charts.js"></script></body></html>

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Heat-ready mobility ideas</title>
+<meta name="description" content="Product ideas, a shortlist and concept details for helping people move through Phoenix heat.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site/style.css"></head><body>
+<nav aria-label="Sections"><div><a class="pg" href="index.html">← Research findings</a><a href="#shortlist"><strong>Shortlist</strong></a><a href="#all">All ideas</a><a href="#ideas-first">First five</a><a href="#ideas-ai">Insurance and AI</a><a href="#ideas-hw">Hardware</a><a href="#ideas-night">Hot nights</a></div></nav>
+<header><div class="in">
+<h1>Ideas for helping people move through Phoenix heat</h1>
+<p class="lead">25 product ideas, the three we shortlisted, and the detail behind each. The evidence they build on is on the <a href="index.html">research findings page</a>.</p>
+</div></header><main>
+
+<section id="shortlist"><h2>Our shortlist: three ways to cut time in dangerous heat</h2>
+<p>All three use the same measure: the minutes someone spends walking or waiting in dangerous heat. One measures those minutes, one helps people avoid them, and one reduces the harm from the rest.</p>
+<article class="pick" id="s-ride"><h3>Ride Trigger with phone alerts</h3><p class="plead">When a planned walk becomes dangerous, a phone alert points to the closest transit that keeps someone out of the heat. If none does, it pays for a short ride.</p><div class="cols"><div><h4>Business model</h4><ul><li>City heat programs pay a season fee, as do health plans for high-risk members</li><li>About $43 per enrolled person each summer in our base case, rides included</li><li>Too costly for average health plan members, so it must focus on people at high risk</li></ul></div><div><h4>Data it needs</h4><ul><li>Valley Metro schedule and live buses: open and tested</li><li>Hourly heat forecasts: open and tested</li><li>Saved trips, with consent</li><li>Still needed: shade by hour and a ride-booking contract</li></ul></div><div><h4>Tech specs</h4><ul><li>Text messages in English and Spanish first, app alerts later</li><li>Trip planner that counts heat for the trip there and back</li><li>Alerts go out before the trip, since iPhones are rated only to 95°F</li><li>Trip details deleted after 30 days</li></ul></div></div><p class="ptest"><strong>First test:</strong> 50 people on two frequent routes for four weeks. About 61% of county residents live within half a mile of a stop at 5 pm, but only 29% are that close to a route running every 15 minutes.</p><p><a class="more" href="https://github.com/Jiacheng-y/heat-ready-city-field-study/blob/main/research/shortlist/ride-trigger.md">Read the full concept</a></p></article>
+<article class="pick" id="s-heat"><h3>Heat Minutes with Wait Button</h3><p class="plead">A solar post signals the driver that someone is waiting, so riders can stand in the shade. It also records waits and heat, which tells the agency what to fix first.</p><div class="cols"><div><h4>Business model</h4><ul><li>Agencies pay $60,000 to $140,000 a year for the software</li><li>Posts cost about $3,000 each, plus $25 a month</li><li>80 well-chosen posts cost about $360,000 over five years</li></ul></div><div><h4>Data it needs</h4><ul><li>Schedule, live buses and shelter list: open and tested</li><li>Boardings by stop: public only to mid-2024, so newer data must be requested</li><li>Real waits and passed riders: collected by the posts</li></ul></div><div><h4>Tech specs</h4><ul><li>Solar power, low-power cellular and a sunlight-readable screen</li><li>Heat sensor and people counting without camera images</li><li>Built to run at 125°F</li><li>The signal light needs city approval</li></ul></div></div><p class="ptest"><strong>First test:</strong> Visit 30 stops, then run posts at 10 for eight weeks. In our prototype ranking, 80 stops account for 57% of waiting at stops without a shelter (<a href="data/processed/wait_button_candidate_stops.csv">top 100 stops</a>).</p><p><a class="more" href="https://github.com/Jiacheng-y/heat-ready-city-field-study/blob/main/research/shortlist/heat-minutes-wait-button.md">Read the full concept</a></p></article>
+<article class="pick" id="s-swap"><h3>Cool Swap</h3><p class="plead">Borrow a chilled pack with a vest or neck wrap, swap it when it warms up, and return it at any station. It starts with outdoor workers, then moves to transit hubs.</p><div class="cols"><div><h4>Business model</h4><ul><li>Employers pay about $3 per worker per shift</li><li>Break-even is about $2.19 at a site of 100 workers</li><li>The margin is thin, so contracts need a minimum</li></ul></div><div><h4>Data it needs</h4><ul><li>Shift times and headcount from the employer</li><li>Hourly heat by site</li><li>Tags that track each pack's use, charge and cleaning</li></ul></div><div><h4>Tech specs</h4><ul><li>Packs that melt at about 58°F</li><li>About an hour of useful cooling per kilogram</li><li>Recharge in under 60 minutes</li><li>First version: a freezer, numbered packs and a spreadsheet</li></ul></div></div><p class="ptest"><strong>First test:</strong> 30 workers at one construction site for two weeks, with an occupational health adviser.</p><p><a class="more" href="https://github.com/Jiacheng-y/heat-ready-city-field-study/blob/main/research/shortlist/cool-swap.md">Read the full concept</a></p></article>
+<p class="src">Prices and costs are our starting assumptions, not quotes. The stop ranking mixes 2024 ridership with 2026 schedules and shelters, so it is a prototype and separate from the 2025 findings above. The model is in <a href="https://github.com/Jiacheng-y/heat-ready-city-field-study/blob/main/src/12_shortlist_models.py">the repository</a>.</p></section>
+
+<section id="all"><h2>All 25 ideas</h2>
+<p>We generated these in four rounds: first ideas, then bolder insurance and AI ideas, then hardware, then ideas for hot nights. Shortlisted ideas are marked ★. Business models, risks and first tests for every idea are in <a href="https://github.com/Jiacheng-y/heat-ready-city-field-study/blob/main/research/product-directions.md">product directions</a>.</p></section>
+
+<section id="ideas-first"><h2>First five ideas</h2>
+<div class="scroll"><table><tr><th>Idea</th><th>What it does</th><th>Who pays</th></tr>
+<tr><td><strong>Heat Minutes</strong><br><a class="star" href="#shortlist">★ Shortlisted</a></td><td>Ranks stops and schedule changes by the rider time in dangerous heat they would save</td><td>Transit agencies, by subscription</td></tr>
+<tr><td><strong>Leave Now</strong></td><td>Texts riders when to leave an air-conditioned place for a bus that is really coming</td><td>Agencies, universities and employers, per rider</td></tr>
+<tr><td><strong>Cool Waits</strong></td><td>Turns businesses near stops into waiting rooms with live arrivals</td><td>Businesses and sponsors</td></tr>
+<tr><td><strong>Ride Trigger</strong><br><a class="star" href="#shortlist">★ Shortlisted</a></td><td>Switches on ride credits when a person's walk becomes dangerous</td><td>Cities, health plans and funders</td></tr>
+<tr><td><strong>Commute-Aware Shifts</strong></td><td>Plans work hours around the heat of the commute as well as the job</td><td>Employers, per worker</td></tr></table></div>
+<p class="src">Arizona State University already offers an open-source shady route finder, <a href="https://news.asu.edu/20260610-environment-and-sustainability-new-cool-routes-app-maps-shadiest-routes-your-walk">Cool Routes</a>, so we do not suggest building another. Business models, risks and first tests are in <a href="https://github.com/Jiacheng-y/heat-ready-city-field-study/blob/main/research/product-directions.md">product directions</a>.</p>
+</section>
+
+<section id="ideas-ai"><h2>Insurance and AI ideas</h2>
+<p>Heat insurance already exists, and usually pays when the temperature at one station passes a line. Swiss Re reportedly covers an Arizona city when its 10-day average passes 102°F. On Phoenix's own record, that rule would have paid in only two of the last eleven years.</p>
+<figure><figcaption><h3>Heat deaths each year, and when that trigger would have paid</h3></figcaption><div class="key"><span><i style="background:var(--hot)"></i>Would have paid</span><span><i style="background:var(--mute)"></i>No payout</span></div><div id="c-ins"></div><p class="src">Sources: trigger as reported by <a href="https://www.theinsurer.com/parametric-insurer/reinsurancemonth/insurance-industry-can-play-a-role-in-extreme-heat-adaptation-and-risk-transfer-2026-09-07/">The Insurer, September 2026</a>, for a city it did not name; NOAA weather at Sky Harbor; Maricopa County deaths. Deaths depend on far more than weather, and rare payouts keep premiums low. The point is only that airport temperature misses much of the harm.</p></figure>
+<div class="scroll"><table><tr><th>Idea</th><th>What it does</th><th>Who pays</th></tr>
+<tr><td><strong>Exposure Cover</strong></td><td>Insurance that pays on how long people are in dangerous heat, and funds extra buses and rides that day</td><td>Cities, agencies and insurers</td></tr>
+<tr><td><strong>Cool Day Pay</strong></td><td>Replaces part of a day's pay when a worker's shift or route is dangerous</td><td>Employers, gig platforms and funders</td></tr>
+<tr><td><strong>Shade Dividend</strong></td><td>Insurers fund cooling and share the savings in claims</td><td>Health plans and injury insurers</td></tr>
+<tr><td><strong>Heat Dispatcher</strong> (AI)</td><td>Advises which buses to hold or send to cut waiting in the heat</td><td>Transit agencies</td></tr>
+<tr><td><strong>Shade Twin</strong> (AI)</td><td>Reads street photos to know the shade at every stop, hour by hour</td><td>Cities, agencies and mapping firms</td></tr>
+<tr><td><strong>Heat Line</strong> (AI)</td><td>A phone line in English and Spanish that calls riders when their bus fails on a hot day</td><td>Agencies and health plans</td></tr>
+<tr><td><strong>Cool Hours</strong> (AI)</td><td>Moves appointments to cooler hours for people without cars</td><td>Clinics, courts and benefit offices</td></tr>
+<tr><td><strong>Heat Rehearsal</strong> (AI)</td><td>Tests heat emergencies on a simulated city before summer</td><td>Emergency managers and utilities</td></tr></table></div>
+<p><strong>Would insurers pay?</strong> They gain when a city or employer pays the premium, so Exposure Cover can work for rare extreme summers. They have little reason to fund shade themselves, because the savings are small and shared with rivals. See the <a href="https://github.com/Jiacheng-y/heat-ready-city-field-study/blob/main/research/insurance-financials.md">insurance financials</a>.</p>
+<p class="src">Business models, risks and first tests for each are in <a href="https://github.com/Jiacheng-y/heat-ready-city-field-study/blob/main/research/product-directions.md#more-ideas-insurance-and-ai">product directions</a>.</p>
+</section>
+
+<section id="ideas-hw"><h2>Hardware ideas</h2>
+<p>An app cannot shade anyone, and phones fail in the sun. These put something useful at the stop.</p>
+<div class="scroll"><table><tr><th>Idea</th><th>What it does</th><th>Who pays</th></tr>
+<tr><td><strong>Wait Button</strong><br><a class="star" href="#shortlist">★ Shortlisted</a></td><td>A solar post that signals the driver, so riders can wait in nearby shade without being passed</td><td>Transit agencies</td></tr>
+<tr><td><strong>Body-Heat Meter</strong></td><td>Measures the heat a waiting person feels and counts how many are waiting</td><td>Cities and insurers</td></tr>
+<tr><td><strong>Afternoon Panel</strong></td><td>A bolt-on side panel that blocks the low evening sun at existing shelters</td><td>Cities and shelter owners</td></tr>
+<tr><td><strong>Cool Swap</strong><br><a class="star" href="#shortlist">★ Shortlisted</a></td><td>Lends cooling packs at one station and takes them back at another</td><td>Employers and sponsors</td></tr>
+<tr><td><strong>Roaming Shade</strong></td><td>Towable shade that moves each week to the stops with the most exposure</td><td>Cities and event hosts</td></tr>
+<tr><td><strong>Night-Charged Bench</strong></td><td>Stores cold overnight and cools the seat in late afternoon</td><td>Cities and research funders</td></tr></table></div>
+<p class="src">What already exists, risks and first tests are in <a href="https://github.com/Jiacheng-y/heat-ready-city-field-study/blob/main/research/product-directions.md#hardware-ideas">product directions</a>.</p>
+</section>
+
+<section id="ideas-night"><h2>Ideas for hot nights</h2>
+<p>The heat stays after dark, but buses and listed cooling sites mostly stop. <a href="index.html#night">See the night data</a>.</p>
+<div class="scroll"><table><tr><th>Idea</th><th>What it does</th><th>Who pays</th></tr>
+<tr><td><strong>AC Guardian</strong></td><td>Spots a failing air conditioner before bedtime and sends a repair, a loaner or a ride</td><td>Health plans, utilities and landlords</td></tr>
+<tr><td><strong>Night Fleet</strong></td><td>Turns a few parked buses into cool rooms that travel overnight</td><td>Cities and transit agencies</td></tr>
+<tr><td><strong>Cool Room Tonight</strong></td><td>Books unsold hotel rooms for people whose cooling fails</td><td>Cities, health plans and insurance</td></tr>
+<tr><td><strong>Sleep Cool Kit</strong></td><td>Cools the bed instead of the home, with a warning when it is time to leave</td><td>Health plans and aid groups</td></tr>
+<tr><td><strong>After-Dark Routes</strong></td><td>Shows when a route has cooled, and lights it as people walk</td><td>Cities and employers</td></tr>
+<tr><td><strong>Heat Harvester</strong></td><td>Sends AC waste heat into hot water instead of the street</td><td>Utilities and building owners</td></tr></table></div>
+<p class="src">Evidence, risks and first tests are in <a href="https://github.com/Jiacheng-y/heat-ready-city-field-study/blob/main/research/product-directions.md#ideas-for-hot-nights">product directions</a>.</p>
+</section>
+
+</main><footer>Preliminary research for the Heat Ready City project, December 2026. <a href="index.html">Research findings</a></footer>
+<div id="tip" role="status"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script><script src="site/charts.js"></script></body></html>

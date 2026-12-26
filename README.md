@@ -4,11 +4,15 @@ Preliminary research on one question: **how can a heat-ready city help its peopl
 
 **Read the findings:** https://jiacheng-y.github.io/heat-ready-city-field-study/
 
+**Product ideas and shortlist:** https://jiacheng-y.github.io/heat-ready-city-field-study/ideas.html
+
 ## What is here
 
 | Path | Contents |
 |---|---|
-| `index.html`, `site/` | The findings page (GitHub Pages, served from `main`) |
+| `index.html` | Research findings page (GitHub Pages, served from `main`) |
+| `ideas.html` | Product ideas page, with the shortlist |
+| `site/` | Shared styles, charts and data for both pages |
 | `src/` | Numbered scripts that collect and analyze the data |
 | `data/processed/` | Results behind every chart |
 | `research/shortlist/` | The three shortlisted concepts in detail |
